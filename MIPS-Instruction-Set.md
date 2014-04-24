@@ -15,15 +15,8 @@ BEQ         | Branch On Equal                             | if Rs == Rt <br> PC 
 BEQL        | Branch On Equal Likely                      | if Rs == Rt <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BGEZ        | Branch on Greater Than or Equal To Zero     | if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
 BGEZAL      | Branch on Greater Than or <br> Equal To Zero And Link | GPR[31] = PC + 8 <br> if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
-BGEZALL     | Branch on Greater Than or                   | GPR[31] = PC + 8
-            | Equal To Zero And Link Likely               | if !Rs[31]
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
-BGEZL       | Branch on Greater Than or                   | if !Rs[31]
-            | Equal To Zero Likely                        | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
+BGEZALL     | Branch on Greater Than or <br> Equal To Zero And Link Likely | GPR[31] = PC + 8 <br> if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
+BGEZL       | Branch on Greater Than or <br> Equal To Zero Likely | if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BGTZ        | Branch on Greater Than Zero                 | if !Rs[31] && Rs != 0
             |                                             | &nbsp;&nbsp; PC += (signed)offset
 BGTZL       | Branch on Greater Than Zero Likely          | if !Rs[31] && Rs != 0
@@ -87,15 +80,11 @@ JALR        | Jump and Link Register                      | Rd = PC + 8
             |                                             | PC = Rs
 JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears
             |                                             | execution and instruction hazards
-JALRC       | Jump and Link Register Compact - do not     | Rd = PC + 2
-            | execute instruction in jump delay slot      | PC = Rs
-            | (MIPS16e only)                              | 
+JALRC       | Jump and Link Register Compact - do not <br> execute instruction in jump delay slot <br> (MIPS16e only) | Rd = PC + 2 <br> PC = Rs
 JR          | Jump Register                               | PC = Rs
 JR.HB       | Jump Register with Hazard Barrier           | Like JR, but also clears execution
             |                                             | and instruction hazards
-JRC         | Jump Register Compact - do not execute      | PC = Rs
-            | instruction in jump delay slot              |  
-            | (MIPS16e only)                              | 
+JRC         | Jump Register Compact - do not execute <br> instruction in jump delay slot <br> (MIPS16e only) | PC = Rs
 LB          | Load Byte                                   | Rt = (byte)Mem[Rs+offset]
 LBU         | Unsigned Load Byte                          | Rt = (ubyte))Mem[Rs+offset]
 LH          | Load Halfword                               | Rt = (half)Mem[Rs+offset]
