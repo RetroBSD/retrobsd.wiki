@@ -30,9 +30,9 @@ BGTZL       | Branch on Greater Than Zero Likely          | if !Rs[31] && Rs != 
             |                                             | &nbsp;&nbsp; PC += (signed)offset
             |                                             | else
             |                                             | &nbsp;&nbsp; Ignore Next Instruction
-BLEZ        | Branch on Less Than or Equal to Zero        | if Rs[31] || Rs == 0
+BLEZ        | Branch on Less Than or Equal to Zero        | if Rs[31] &#124;&#124; Rs == 0
             |                                             | &nbsp;&nbsp; PC += (signed)offset
-BLEZL       | Branch on Less Than or Equal to Zero Likely | if Rs[31] || Rs == 0
+BLEZL       | Branch on Less Than or Equal to Zero Likely | if Rs[31] &#124;&#124; Rs == 0
             |                                             | &nbsp;&nbsp; PC += (signed)offset
             |                                             | else
             |                                             | &nbsp;&nbsp; Ignore Next Instruction
@@ -80,9 +80,9 @@ ERET        | Return from Exception                       | if SR[2]
             |                                             | LL = 0
 EXT         | Extract Bit Field                           | Rt = ExtractField(Rs, pos, size)
 INS         | Insert Bit Field                            | Rt = InsertField(Rs, Rt, pos, size)
-J           | Unconditional Jump                          | PC = PC[31:28] || offset<<2
+J           | Unconditional Jump                          | PC = PC[31:28] &#124;&#124; offset<<2
 JAL         | Jump and Link                               | GPR[31] = PC + 8
-            |                                             | PC = PC[31:28] || offset<<2
+            |                                             | PC = PC[31:28] &#124;&#124; offset<<2
 JALR        | Jump and Link Register                      | Rd = PC + 8
             |                                             | PC = Rs
 JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears
@@ -108,8 +108,8 @@ LW          | Load Word                                   | Rt = Mem[Rs+offset]
 LWPC        | Load Word, PC relative                      | Rt = Mem[PC+offset]
 LWL         | Load Word Left                              | See Architecture Reference Manual
 LWR         | Load Word Right                             | See Architecture Reference Manual
-MADD        | Multiply-Add                                | HI \| LO += (signed)Rs * (signed)Rt
-MADDU       | Multiply-Add Unsigned                       | HI \| LO += (uns)Rs * (uns)Rt
+MADD        | Multiply-Add                                | HI &#124; LO += (signed)Rs * (signed)Rt
+MADDU       | Multiply-Add Unsigned                       | HI &#124; LO += (uns)Rs * (uns)Rt
 MFC0        | Move From Coprocessor 0                     | Rt = CPR[0, Rd, sel]
 MFHI        | Move From HI                                | Rd = HI
 MFLO        | Move From LO                                | Rd = LO
@@ -117,28 +117,28 @@ MOVN        | Move Conditional on Not Zero                | if Rt != 0 then
             |                                             | &nbsp;&nbsp; Rd = Rs
 MOVZ        | Move Conditional on Zero                    | if Rt = 0 then
             |                                             | &nbsp;&nbsp; Rd = Rs
-MSUB        | Multiply-Subtract                           | HI \| LO -= (signed)Rs * (signed)Rt
-MSUBU       | Multiply-Subtract Unsigned                  | HI \| LO -= (uns)Rs * (uns)Rt
+MSUB        | Multiply-Subtract                           | HI &#124; LO -= (signed)Rs * (signed)Rt
+MSUBU       | Multiply-Subtract Unsigned                  | HI &#124; LO -= (uns)Rs * (uns)Rt
 MTC0        | Move To Coprocessor 0                       | CPR[0, n, Sel] = Rt
 MTHI        | Move To HI                                  | HI = Rs
 MTLO        | Move To LO                                  | LO = Rs
-MUL         | Multiply with register write                | HI \| LO = Unpredictable
+MUL         | Multiply with register write                | HI &#124; LO = Unpredictable
             |                                             | Rd = ((signed)Rs * (signed)Rt) [31:0]
-MULT        | Integer Multiply                            | HI | LO = (signed)Rs * (signed)Rd
-MULTU       | Unsigned Multiply                           | HI | LO = (uns)Rs * (uns)Rd
+MULT        | Integer Multiply                            | HI &#124; LO = (signed)Rs * (signed)Rd
+MULTU       | Unsigned Multiply                           | HI &#124; LO = (uns)Rs * (uns)Rd
 NOP         | No Operation                                | 
             | (Assembler idiom for: SLL r0, r0, r0)       | 
-NOR         | Logical NOR                                 | Rd = ~(Rs | Rt)
-OR          | Logical OR                                  | Rd = Rs | Rt
-ORI         | Logical OR Immediate                        | Rt = Rs | Immed
+NOR         | Logical NOR                                 | Rd = ~(Rs &#124; Rt)
+OR          | Logical OR                                  | Rd = Rs &#124; Rt
+ORI         | Logical OR Immediate                        | Rt = Rs &#124; Immed
 RDHWR       | Read Hardware Register                      | Allows unprivileged access
             |                                             | to registers enabled by
             |                                             | HWREna register
 RDPGPR      | Read GPR from Previous Shadow Set           | Rt = SGPR[SRSCtl.PSS, Rd]
 RESTORE     | Restore registers and deallocate stack      | See Architecture Reference Manual
             | frame (MIPS16e only)                        | 
-ROTR        | Rotate Word Right                           | Rd = Rt[sa-1..0] || Rt[31..sa]
-ROTRV       | Rotate Word Right Variable                  | Rd = Rt[Rs-1..0] || Rt[31..Rs]
+ROTR        | Rotate Word Right                           | Rd = Rt[sa-1..0] &#124;&#124; Rt[31..sa]
+ROTRV       | Rotate Word Right Variable                  | Rd = Rt[Rs-1..0] &#124;&#124; Rt[31..Rs]
 SAVE        | Save registers and allocate stack frame     | See Architecture Reference Manual
             | (MIPS16e only)                              | 
 SB          | Store Byte                                  | (byte)Mem[Rs+offset] = Rt
@@ -205,8 +205,7 @@ TNEI        | Trap if Not Equal Immediate                 | if Rs != (signed)Imm
             |                                             | &nbsp;&nbsp; TrapException
 WAIT        | Wait for Interrupts                         | Stall until interrupt occurs
 WRPGPR      | Write to GPR in Previous Shadow Set         | SGPR[SRSCtl.PSS, Rd] = Rt
-WSBH        | Word Swap Bytes Within Halfwords            | Rd = Rt23..16 || Rt31..24 ||
-            |                                             | &nbsp;&nbsp;  Rt7..0   || Rt15..8
+WSBH        | Word Swap Bytes Within Halfwords            | Rd = Rt23..16 &#124;&#124; Rt31..24 &#124;&#124; Rt7..0 &#124;&#124; Rt15..8
 XOR         | Exclusive OR                                | Rd = Rs ^ Rt
 XORI        | Exclusive OR Immediate                      | Rt = Rs ^ (uns)Immed
 ZEB         | Zero-extend byte (MIPS16e only)             | Rt = (ubyte) Rs
