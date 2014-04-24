@@ -1,4 +1,4 @@
-The PIC32 family instruction set complies with the MIPS32 Release 2 instruction set architecture.  Refer to "MIPS32 Architecture for Programmers Volume II: The MIPS32 Instruction Set" at www.mips.com for more information.
+The PIC32 family instruction set complies with the MIPS32 Release 2 instruction set architecture.  Refer to "MIPS32 Architecture for Programmers Volume II: The MIPS32 Instruction Set" at [www.imgtec.com](http://www.imgtec.com/mips/mips32-architecture.asp) for more information.
 
 Instruction | Description                                 | Function
 ------------|---------------------------------------------|--------------------
