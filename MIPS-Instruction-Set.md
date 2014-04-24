@@ -28,7 +28,7 @@ BLTZALL     | Branch on Less Than Zero And Link Likely    | GPR[31] = PC + 8 <br
 BLTZL       | Branch on Less Than Zero Likely             | if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BNE         | Branch on Not Equal                         | if Rs != Rt <br> &nbsp;&nbsp; PC += (signed)offset
 BNEL        | Branch on Not Equal Likely                  | if Rs != Rt <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
-BREAK       | Breakpoint Break Exception                  | 
+BREAK       | Breakpoint Break Exception                  | See Software User's Manual
 CLO         | Count Leading Ones                          | Rd = NumLeadingOnes(Rs)
 CLZ         | Count Leading Zeroes                        | Rd = NumLeadingZeroes(Rs)
 COP0        | Coprocessor 0 Operation                     | See Software User's Manual
@@ -37,18 +37,18 @@ DERET       | Return from Debug Exception                 | PC = DEPC <br>
 DI          | Atomically Disable Interrupts               | Rt = Status; Status.IE = 0
 DIV         | Divide                                      | LO = (signed)Rs / (signed)Rt <br> HI = (signed)Rs % (signed)Rt
 DIVU        | Unsigned Divide                             | LO = (uns)Rs / (uns)Rt <br> HI = (uns)Rs % (uns)Rt
-EHB         | Execution Hazard Barrier                    | Stop instruction execution <br> until execution hazards <br> are cleared
-EI          | Atomically Enable Interrupts                | Rt = Status; StatusIE = 1
-ERET        | Return from Exception                       | if SR[2] <br> &nbsp;&nbsp; PC = ErrorEPC <br> &nbsp;&nbsp; SR[2] = 0 <br> else <br> &nbsp;&nbsp; PC = EPC <br> &nbsp;&nbsp; SR[1] = 0 <br> LL = 0
+EHB         | Execution Hazard Barrier                    | Stop instruction execution until execution hazards are cleared
+EI          | Atomically Enable Interrupts                | Rt = Status <br> StatusIE = 1
+ERET        | Return from Exception                       | if Status[2] <br> &nbsp;&nbsp; PC = ErrorEPC <br> &nbsp;&nbsp; Status[2] = 0 <br> else <br> &nbsp;&nbsp; PC = EPC <br> &nbsp;&nbsp; Status[1] = 0 <br> LL = 0
 EXT         | Extract Bit Field                           | Rt = ExtractField(Rs, pos, size)
 INS         | Insert Bit Field                            | Rt = InsertField(Rs, Rt, pos, size)
 J           | Unconditional Jump                          | PC = PC[31:28] &#124;&#124; offset<<2
 JAL         | Jump and Link                               | GPR[31] = PC + 8 <br> PC = PC[31:28] &#124;&#124; offset<<2
 JALR        | Jump and Link Register                      | Rd = PC + 8 <br> PC = Rs
-JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears <br> execution and instruction hazards
+JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears execution and instruction hazards
 JALRC       | Jump and Link Register Compact - do not <br> execute instruction in jump delay slot <br> (MIPS16e only) | Rd = PC + 2 <br> PC = Rs
 JR          | Jump Register                               | PC = Rs
-JR.HB       | Jump Register with Hazard Barrier           | Like JR, but also clears execution <br> and instruction hazards
+JR.HB       | Jump Register with Hazard Barrier           | Like JR, but also clears execution and instruction hazards
 JRC         | Jump Register Compact - do not execute <br> instruction in jump delay slot <br> (MIPS16e only) | PC = Rs
 LB          | Load Byte                                   | Rt = (byte)Mem[Rs+offset]
 LBU         | Unsigned Load Byte                          | Rt = (ubyte))Mem[Rs+offset]
@@ -81,7 +81,7 @@ NOP         | No Operation                                |
 NOR         | Logical NOR                                 | Rd = ~(Rs &#124; Rt)
 OR          | Logical OR                                  | Rd = Rs &#124; Rt
 ORI         | Logical OR Immediate                        | Rt = Rs &#124; Immed
-RDHWR       | Read Hardware Register                      | Allows unprivileged access <br> to registers enabled by <br> HWREna register
+RDHWR       | Read Hardware Register                      | Allows unprivileged access to registers enabled by HWREna register
 RDPGPR      | Read GPR from Previous Shadow Set           | Rt = SGPR[SRSCtl.PSS, Rd]
 RESTORE     | Restore registers and deallocate stack      | See Architecture Reference Manual
             | frame (MIPS16e only)                        | 
