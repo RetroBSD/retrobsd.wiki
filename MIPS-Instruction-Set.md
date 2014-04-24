@@ -17,81 +17,44 @@ BGEZ        | Branch on Greater Than or Equal To Zero     | if !Rs[31] <br> &nbs
 BGEZAL      | Branch on Greater Than or <br> Equal To Zero And Link | GPR[31] = PC + 8 <br> if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
 BGEZALL     | Branch on Greater Than or <br> Equal To Zero And Link Likely | GPR[31] = PC + 8 <br> if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BGEZL       | Branch on Greater Than or <br> Equal To Zero Likely | if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
-BGTZ        | Branch on Greater Than Zero                 | if !Rs[31] && Rs != 0
+BGTZ        | Branch on Greater Than Zero                 | if !Rs[31] && Rs != 0 <br> &nbsp;&nbsp; PC += (signed)offset
+BGTZL       | Branch on Greater Than Zero Likely          | if !Rs[31] && Rs != 0 <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
+BLEZ        | Branch on Less Than or Equal to Zero        | if Rs[31] &#124;&#124; Rs == 0 <br>
             |                                             | &nbsp;&nbsp; PC += (signed)offset
-BGTZL       | Branch on Greater Than Zero Likely          | if !Rs[31] && Rs != 0
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
-BLEZ        | Branch on Less Than or Equal to Zero        | if Rs[31] &#124;&#124; Rs == 0
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-BLEZL       | Branch on Less Than or Equal to Zero Likely | if Rs[31] &#124;&#124; Rs == 0
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
-BLTZ        | Branch on Less Than Zero                    | if Rs[31]
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-BLTZAL      | Branch on Less Than Zero And Link           | GPR[31] = PC + 8
-            |                                             | if Rs[31]
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-BLTZALL     | Branch on Less Than Zero And Link Likely    | GPR[31] = PC + 8
-            |                                             | if Rs[31]
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
-BLTZL       | Branch on Less Than Zero Likely             | if Rs[31]
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
-BNE         | Branch on Not Equal                         | if Rs != Rt
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-BNEL        | Branch on Not Equal Likely                  | if Rs != Rt
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Ignore Next Instruction
+BLEZL       | Branch on Less Than or Equal to Zero Likely | if Rs[31] &#124;&#124; Rs == 0 <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
+BLTZ        | Branch on Less Than Zero                    | if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
+BLTZAL      | Branch on Less Than Zero And Link           | GPR[31] = PC + 8 <br> if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
+BLTZALL     | Branch on Less Than Zero And Link Likely    | GPR[31] = PC + 8 <br> if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
+BLTZL       | Branch on Less Than Zero Likely             | if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
+BNE         | Branch on Not Equal                         | if Rs != Rt <br> &nbsp;&nbsp; PC += (signed)offset
+BNEL        | Branch on Not Equal Likely                  | if Rs != Rt <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BREAK       | Breakpoint Break Exception                  | 
 CLO         | Count Leading Ones                          | Rd = NumLeadingOnes(Rs)
 CLZ         | Count Leading Zeroes                        | Rd = NumLeadingZeroes(Rs)
 COP0        | Coprocessor 0 Operation                     | See Software User's Manual
-DERET       | Return from Debug Exception                 | PC = DEPC
+DERET       | Return from Debug Exception                 | PC = DEPC <br>
             |                                             | Exit Debug Mode
 DI          | Atomically Disable Interrupts               | Rt = Status; Status.IE = 0
-DIV         | Divide                                      | LO = (signed)Rs / (signed)Rt
-            |                                             | HI = (signed)Rs % (signed)Rt
-DIVU        | Unsigned Divide                             | LO = (uns)Rs / (uns)Rt
-            |                                             | HI = (uns)Rs % (uns)Rt
-EHB         | Execution Hazard Barrier                    | Stop instruction execution
-            |                                             | until execution hazards
-            |                                             | are cleared
+DIV         | Divide                                      | LO = (signed)Rs / (signed)Rt <br> HI = (signed)Rs % (signed)Rt
+DIVU        | Unsigned Divide                             | LO = (uns)Rs / (uns)Rt <br> HI = (uns)Rs % (uns)Rt
+EHB         | Execution Hazard Barrier                    | Stop instruction execution <br> until execution hazards <br> are cleared
 EI          | Atomically Enable Interrupts                | Rt = Status; StatusIE = 1
-ERET        | Return from Exception                       | if SR[2]
-            |                                             | &nbsp;&nbsp; PC = ErrorEPC
-            |                                             | &nbsp;&nbsp; SR[2] = 0
-            |                                             | else
-            |                                             | &nbsp;&nbsp; PC = EPC
-            |                                             | &nbsp;&nbsp; SR[1] = 0
-            |                                             | LL = 0
+ERET        | Return from Exception                       | if SR[2] <br> &nbsp;&nbsp; PC = ErrorEPC <br> &nbsp;&nbsp; SR[2] = 0 <br> else <br> &nbsp;&nbsp; PC = EPC <br> &nbsp;&nbsp; SR[1] = 0 <br> LL = 0
 EXT         | Extract Bit Field                           | Rt = ExtractField(Rs, pos, size)
 INS         | Insert Bit Field                            | Rt = InsertField(Rs, Rt, pos, size)
 J           | Unconditional Jump                          | PC = PC[31:28] &#124;&#124; offset<<2
-JAL         | Jump and Link                               | GPR[31] = PC + 8
-            |                                             | PC = PC[31:28] &#124;&#124; offset<<2
-JALR        | Jump and Link Register                      | Rd = PC + 8
-            |                                             | PC = Rs
-JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears
-            |                                             | execution and instruction hazards
+JAL         | Jump and Link                               | GPR[31] = PC + 8 <br> PC = PC[31:28] &#124;&#124; offset<<2
+JALR        | Jump and Link Register                      | Rd = PC + 8 <br> PC = Rs
+JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears <br> execution and instruction hazards
 JALRC       | Jump and Link Register Compact - do not <br> execute instruction in jump delay slot <br> (MIPS16e only) | Rd = PC + 2 <br> PC = Rs
 JR          | Jump Register                               | PC = Rs
-JR.HB       | Jump Register with Hazard Barrier           | Like JR, but also clears execution
-            |                                             | and instruction hazards
+JR.HB       | Jump Register with Hazard Barrier           | Like JR, but also clears execution <br> and instruction hazards
 JRC         | Jump Register Compact - do not execute <br> instruction in jump delay slot <br> (MIPS16e only) | PC = Rs
 LB          | Load Byte                                   | Rt = (byte)Mem[Rs+offset]
 LBU         | Unsigned Load Byte                          | Rt = (ubyte))Mem[Rs+offset]
 LH          | Load Halfword                               | Rt = (half)Mem[Rs+offset]
 LHU         | Unsigned Load Halfword                      | Rt = (uhalf)Mem[Rs+offset]
-LL          | Load Linked Word                            | Rt = Mem[Rs+offset]
-            |                                             | LL = 1
-            |                                             | LLAdr = Rs + offset
+LL          | Load Linked Word                            | Rt = Mem[Rs+offset] <br> LL = 1 <br> LLAdr = Rs + offset
 LUI         | Load Upper Immediate                        | Rt = immediate << 16
 LW          | Load Word                                   | Rt = Mem[Rs+offset]
 LWPC        | Load Word, PC relative                      | Rt = Mem[PC+offset]
@@ -102,16 +65,14 @@ MADDU       | Multiply-Add Unsigned                       | HI &#124; LO += (uns
 MFC0        | Move From Coprocessor 0                     | Rt = CPR[0, Rd, sel]
 MFHI        | Move From HI                                | Rd = HI
 MFLO        | Move From LO                                | Rd = LO
-MOVN        | Move Conditional on Not Zero                | if Rt != 0 then
-            |                                             | &nbsp;&nbsp; Rd = Rs
-MOVZ        | Move Conditional on Zero                    | if Rt = 0 then
-            |                                             | &nbsp;&nbsp; Rd = Rs
+MOVN        | Move Conditional on Not Zero                | if Rt != 0 then <br> &nbsp;&nbsp; Rd = Rs
+MOVZ        | Move Conditional on Zero                    | if Rt = 0 then <br> &nbsp;&nbsp; Rd = Rs
 MSUB        | Multiply-Subtract                           | HI &#124; LO -= (signed)Rs * (signed)Rt
 MSUBU       | Multiply-Subtract Unsigned                  | HI &#124; LO -= (uns)Rs * (uns)Rt
 MTC0        | Move To Coprocessor 0                       | CPR[0, n, Sel] = Rt
 MTHI        | Move To HI                                  | HI = Rs
 MTLO        | Move To LO                                  | LO = Rs
-MUL         | Multiply with register write                | HI &#124; LO = Unpredictable
+MUL         | Multiply with register write                | HI &#124; LO = Unpredictable <br>
             |                                             | Rd = ((signed)Rs * (signed)Rt) [31:0]
 MULT        | Integer Multiply                            | HI &#124; LO = (signed)Rs * (signed)Rd
 MULTU       | Unsigned Multiply                           | HI &#124; LO = (uns)Rs * (uns)Rd
@@ -120,9 +81,7 @@ NOP         | No Operation                                |
 NOR         | Logical NOR                                 | Rd = ~(Rs &#124; Rt)
 OR          | Logical OR                                  | Rd = Rs &#124; Rt
 ORI         | Logical OR Immediate                        | Rt = Rs &#124; Immed
-RDHWR       | Read Hardware Register                      | Allows unprivileged access
-            |                                             | to registers enabled by
-            |                                             | HWREna register
+RDHWR       | Read Hardware Register                      | Allows unprivileged access <br> to registers enabled by <br> HWREna register
 RDPGPR      | Read GPR from Previous Shadow Set           | Rt = SGPR[SRSCtl.PSS, Rd]
 RESTORE     | Restore registers and deallocate stack      | See Architecture Reference Manual
             | frame (MIPS16e only)                        | 
@@ -131,31 +90,17 @@ ROTRV       | Rotate Word Right Variable                  | Rd = Rt[Rs-1..0] &#1
 SAVE        | Save registers and allocate stack frame     | See Architecture Reference Manual
             | (MIPS16e only)                              | 
 SB          | Store Byte                                  | (byte)Mem[Rs+offset] = Rt
-SC          | Store Conditional Word                      | if LL = 1
-            |                                             | &nbsp;&nbsp; mem[Rs+offset] = Rt
-            |                                             | Rt = LL
+SC          | Store Conditional Word                      | if LL = 1 <br> &nbsp;&nbsp; mem[Rs+offset] = Rt <br> Rt = LL
 SDBBP       | Software Debug Break Point                  | Trap to SW Debug Handler
 SEB         | Sign-Extend Byte                            | Rd = (byte)Rs
 SEH         | Sign-Extend Half                            | Rd = (half)Rs
 SH          | Store Half                                  | (half)Mem[Rs+offset] = Rt
 SLL         | Shift Left Logical                          | Rd = Rt << sa
 SLLV        | Shift Left Logical Variable                 | Rd = Rt << Rs[4:0]
-SLT         | Set on Less Than                            | if (signed)Rs < (signed)Rt
-            |                                             | &nbsp;&nbsp; Rd = 1
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Rd = 0
-SLTI        | Set on Less Than Immediate                  | if (signed)Rs < (signed)Immed
-            |                                             | &nbsp;&nbsp; Rt = 1
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Rt = 0
-SLTIU       | Set on Less Than Immediate Unsigned         | if (uns)Rs < (uns)Immed
-            |                                             | &nbsp;&nbsp; Rt = 1
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Rt = 0
-SLTU        | Set on Less Than Unsigned                   | if (uns)Rs < (uns)Immed
-            |                                             | &nbsp;&nbsp; Rd = 1
-            |                                             | else
-            |                                             | &nbsp;&nbsp; Rd = 0
+SLT         | Set on Less Than                            | if (signed)Rs < (signed)Rt <br> &nbsp;&nbsp; Rd = 1 <br> else <br> &nbsp;&nbsp; Rd = 0
+SLTI        | Set on Less Than Immediate                  | if (signed)Rs < (signed)Immed <br> &nbsp;&nbsp; Rt = 1 <br> else <br> &nbsp;&nbsp; Rt = 0
+SLTIU       | Set on Less Than Immediate Unsigned         | if (uns)Rs < (uns)Immed <br> &nbsp;&nbsp; Rt = 1 <br> else <br> &nbsp;&nbsp; Rt = 0
+SLTU        | Set on Less Than Unsigned                   | if (uns)Rs < (uns)Immed <br> &nbsp;&nbsp; Rd = 1 <br> else <br> &nbsp;&nbsp; Rd = 0
 SRA         | Shift Right Arithmetic                      | Rd = (signed)Rt >> sa
 SRAV        | Shift Right Arithmetic Variable             | Rd = (signed)Rt >> Rs[4:0]
 SRL         | Shift Right Logical                         | Rd = (uns)Rt >> sa
@@ -168,30 +113,19 @@ SWL         | Store Word Left                             | See Architecture Ref
 SWR         | Store Word Right                            | See Architecture Reference Manual
 SYNC        | Synchronize                                 | See Software User's Manual
 SYSCALL     | System Call                                 | SystemCallException
-TEQ         | Trap if Equal                               | if Rs == Rt
-            |                                             | &nbsp;&nbsp; TrapException
-TEQI        | Trap if Equal Immediate                     | if Rs == (signed)Immed
-            |                                             | &nbsp;&nbsp; TrapException
-TGE         | Trap if Greater Than or Equal               | if (signed)Rs >= (signed)Rt
-            |                                             | &nbsp;&nbsp; TrapException
-TGEI        | Trap if Greater Than or Equal Immediate     | if (signed)Rs >= (signed)Immed
-            |                                             | &nbsp;&nbsp; TrapException
+TEQ         | Trap if Equal                               | if Rs == Rt <br> &nbsp;&nbsp; TrapException
+TEQI        | Trap if Equal Immediate                     | if Rs == (signed)Immed <br> &nbsp;&nbsp; TrapException
+TGE         | Trap if Greater Than or Equal               | if (signed)Rs >= (signed)Rt <br> &nbsp;&nbsp; TrapException
+TGEI        | Trap if Greater Than or Equal Immediate     | if (signed)Rs >= (signed)Immed <br> &nbsp;&nbsp; TrapException
 TGEIU       | Trap if Greater Than or                     | if (uns)Rs >= (uns)Immed
             | Equal Immediate Unsigned                    | &nbsp;&nbsp; TrapException
-TGEU        | Trap if Greater Than or Equal Unsigned      | if (uns)Rs >= (uns)Rt
-            |                                             | &nbsp;&nbsp; TrapException
-TLT         | Trap if Less Than                           | if (signed)Rs < (signed)Rt
-            |                                             | &nbsp;&nbsp; TrapException
-TLTI        | Trap if Less Than Immediate                 | if (signed)Rs < (signed)Immed
-            |                                             | &nbsp;&nbsp; TrapException
-TLTIU       | Trap if Less Than Immediate Unsigned        | if (uns)Rs < (uns)Immed
-            |                                             | &nbsp;&nbsp; TrapException
-TLTU        | Trap if Less Than Unsigned                  | if (uns)Rs < (uns)Rt
-            |                                             | &nbsp;&nbsp; TrapException
-TNE         | Trap if Not Equal                           | if Rs != Rt
-            |                                             | &nbsp;&nbsp; TrapException
-TNEI        | Trap if Not Equal Immediate                 | if Rs != (signed)Immed
-            |                                             | &nbsp;&nbsp; TrapException
+TGEU        | Trap if Greater Than or Equal Unsigned      | if (uns)Rs >= (uns)Rt <br> &nbsp;&nbsp; TrapException
+TLT         | Trap if Less Than                           | if (signed)Rs < (signed)Rt <br> &nbsp;&nbsp; TrapException
+TLTI        | Trap if Less Than Immediate                 | if (signed)Rs < (signed)Immed <br> &nbsp;&nbsp; TrapException
+TLTIU       | Trap if Less Than Immediate Unsigned        | if (uns)Rs < (uns)Immed <br> &nbsp;&nbsp; TrapException
+TLTU        | Trap if Less Than Unsigned                  | if (uns)Rs < (uns)Rt <br> &nbsp;&nbsp; TrapException
+TNE         | Trap if Not Equal                           | if Rs != Rt <br> &nbsp;&nbsp; TrapException
+TNEI        | Trap if Not Equal Immediate                 | if Rs != (signed)Immed <br> &nbsp;&nbsp; TrapException
 WAIT        | Wait for Interrupts                         | Stall until interrupt occurs
 WRPGPR      | Write to GPR in Previous Shadow Set         | SGPR[SRSCtl.PSS, Rd] = Rt
 WSBH        | Word Swap Bytes Within Halfwords            | Rd = Rt23..16 &#124;&#124; Rt31..24 &#124;&#124; Rt7..0 &#124;&#124; Rt15..8
