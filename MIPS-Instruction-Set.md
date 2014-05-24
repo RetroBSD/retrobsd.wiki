@@ -5,7 +5,6 @@ Instruction | Description                                 | Function
 ADD         | Integer Add                                 | Rd = Rs + Rt
 ADDI        | Integer Add Immediate                       | Rt = Rs + Immed
 ADDIU       | Unsigned Integer Add Immediate              | Rt = Rs +u Immed
-ADDIUPC     | Unsigned Integer Add Immediate to PC <br> (MIPS16e only) | Rt = PC +u Immed
 ADDU        | Unsigned Integer Add                        | Rd = Rs +u Rt
 AND         | Logical AND                                 | Rd = Rs & Rt
 ANDI        | Logical AND Immediate                       | Rt = Rs & Immed[15:0]
@@ -46,10 +45,8 @@ J           | Unconditional Jump                          | PC = PC[31:28] &#124
 JAL         | Jump and Link                               | GPR[31] = PC + 8 <br> PC = PC[31:28] &#124;&#124; offset<<2
 JALR        | Jump and Link Register                      | Rd = PC + 8 <br> PC = Rs
 JALR.HB     | Jump and Link Register with Hazard Barrier  | Like JALR, but also clears execution and instruction hazards
-JALRC       | Jump and Link Register Compact - do not <br> execute instruction in jump delay slot <br> (MIPS16e only) | Rd = PC + 2 <br> PC = Rs
 JR          | Jump Register                               | PC = Rs
 JR.HB       | Jump Register with Hazard Barrier           | Like JR, but also clears execution and instruction hazards
-JRC         | Jump Register Compact - do not execute <br> instruction in jump delay slot <br> (MIPS16e only) | PC = Rs
 LB          | Load Byte                                   | Rt = (byte)Mem[Rs+offset]
 LBU         | Unsigned Load Byte                          | Rt = (ubyte))Mem[Rs+offset]
 LH          | Load Halfword                               | Rt = (half)Mem[Rs+offset]
@@ -83,12 +80,8 @@ OR          | Logical OR                                  | Rd = Rs &#124; Rt
 ORI         | Logical OR Immediate                        | Rt = Rs &#124; Immed
 RDHWR       | Read Hardware Register                      | Allows unprivileged access to registers enabled by HWREna register
 RDPGPR      | Read GPR from Previous Shadow Set           | Rt = SGPR[SRSCtl.PSS, Rd]
-RESTORE     | Restore registers and deallocate stack      | See Architecture Reference Manual
-            | frame (MIPS16e only)                        | 
 ROTR        | Rotate Word Right                           | Rd = Rt[sa-1..0] &#124;&#124; Rt[31..sa]
 ROTRV       | Rotate Word Right Variable                  | Rd = Rt[Rs-1..0] &#124;&#124; Rt[31..Rs]
-SAVE        | Save registers and allocate stack frame     | See Architecture Reference Manual
-            | (MIPS16e only)                              | 
 SB          | Store Byte                                  | (byte)Mem[Rs+offset] = Rt
 SC          | Store Conditional Word                      | if LL = 1 <br> &nbsp;&nbsp; mem[Rs+offset] = Rt <br> Rt = LL
 SDBBP       | Software Debug Break Point                  | Trap to SW Debug Handler
@@ -131,5 +124,15 @@ WRPGPR      | Write to GPR in Previous Shadow Set         | SGPR[SRSCtl.PSS, Rd]
 WSBH        | Word Swap Bytes Within Halfwords            | Rd = Rt23..16 &#124;&#124; Rt31..24 &#124;&#124; Rt7..0 &#124;&#124; Rt15..8
 XOR         | Exclusive OR                                | Rd = Rs ^ Rt
 XORI        | Exclusive OR Immediate                      | Rt = Rs ^ (uns)Immed
-ZEB         | Zero-extend byte (MIPS16e only)             | Rt = (ubyte) Rs
-ZEH         | Zero-extend half (MIPS16e only)             | Rt = (uhalf) Rs
+
+## MIPS16e specific instructions
+
+Instruction | Description                                 | Function
+------------|---------------------------------------------|--------------------
+ADDIUPC     | Unsigned Integer Add Immediate to PC        | Rt = PC +u Immed
+JALRC       | Jump and Link Register Compact - do not <br> execute instruction in jump delay slot | Rd = PC + 2 <br> PC = Rs
+JRC         | Jump Register Compact - do not execute <br> instruction in jump delay slot | PC = Rs
+RESTORE     | Restore registers and deallocate stack frame | See Architecture Reference Manual
+SAVE        | Save registers and allocate stack frame     | See Architecture Reference Manual
+ZEB         | Zero-extend byte                            | Rt = (ubyte) Rs
+ZEH         | Zero-extend half                            | Rt = (uhalf) Rs
