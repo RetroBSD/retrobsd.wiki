@@ -106,6 +106,16 @@ SWL         | Store Word Left                             | See Architecture Ref
 SWR         | Store Word Right                            | See Architecture Reference Manual
 SYNC        | Synchronize                                 | See Software User's Manual
 SYSCALL     | System Call                                 | SystemCallException
+WAIT        | Wait for Interrupts                         | Stall until interrupt occurs
+WRPGPR      | Write to GPR in Previous Shadow Set         | SGPR[SRSCtl.PSS, Rd] = Rt
+WSBH        | Word Swap Bytes Within Halfwords            | Rd = Rt23..16 &#124;&#124; Rt31..24 &#124;&#124; Rt7..0 &#124;&#124; Rt15..8
+XOR         | Exclusive OR                                | Rd = Rs ^ Rt
+XORI        | Exclusive OR Immediate                      | Rt = Rs ^ (uns)Immed
+
+## Trap instructions
+
+Instruction | Description                                 | Function
+------------|---------------------------------------------|--------------------
 TEQ         | Trap if Equal                               | if Rs == Rt <br> &nbsp;&nbsp; TrapException
 TEQI        | Trap if Equal Immediate                     | if Rs == (signed)Immed <br> &nbsp;&nbsp; TrapException
 TGE         | Trap if Greater Than or Equal               | if (signed)Rs >= (signed)Rt <br> &nbsp;&nbsp; TrapException
@@ -119,11 +129,6 @@ TLTIU       | Trap if Less Than Immediate Unsigned        | if (uns)Rs < (uns)Im
 TLTU        | Trap if Less Than Unsigned                  | if (uns)Rs < (uns)Rt <br> &nbsp;&nbsp; TrapException
 TNE         | Trap if Not Equal                           | if Rs != Rt <br> &nbsp;&nbsp; TrapException
 TNEI        | Trap if Not Equal Immediate                 | if Rs != (signed)Immed <br> &nbsp;&nbsp; TrapException
-WAIT        | Wait for Interrupts                         | Stall until interrupt occurs
-WRPGPR      | Write to GPR in Previous Shadow Set         | SGPR[SRSCtl.PSS, Rd] = Rt
-WSBH        | Word Swap Bytes Within Halfwords            | Rd = Rt23..16 &#124;&#124; Rt31..24 &#124;&#124; Rt7..0 &#124;&#124; Rt15..8
-XOR         | Exclusive OR                                | Rd = Rs ^ Rt
-XORI        | Exclusive OR Immediate                      | Rt = Rs ^ (uns)Immed
 
 ## MIPS16e specific instructions
 
