@@ -130,8 +130,8 @@ XORI        | Exclusive OR Immediate                      | Rt = Rs ^ (uns)Immed
 Instruction | Description                                 | Function
 ------------|---------------------------------------------|--------------------
 ADDIUPC     | Unsigned Integer Add Immediate to PC        | Rt = PC +u Immed
-JALRC       | Jump and Link Register Compact - do not <br> execute instruction in jump delay slot | Rd = PC + 2 <br> PC = Rs
-JRC         | Jump Register Compact - do not execute <br> instruction in jump delay slot | PC = Rs
+JALRC       | Jump and Link Register Compact              | Rd = PC + 2 <br> PC = Rs
+JRC         | Jump Register Compact                       | PC = Rs
 RESTORE     | Restore registers and deallocate stack frame | See Architecture Reference Manual
 SAVE        | Save registers and allocate stack frame     | See Architecture Reference Manual
 ZEB         | Zero-extend byte                            | Rt = (ubyte) Rs
