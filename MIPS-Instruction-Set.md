@@ -18,8 +18,7 @@ BGEZALL     | Branch on Greater Than or <br> Equal To Zero And Link Likely | GPR
 BGEZL       | Branch on Greater Than or <br> Equal To Zero Likely | if !Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BGTZ        | Branch on Greater Than Zero                 | if !Rs[31] && Rs != 0 <br> &nbsp;&nbsp; PC += (signed)offset
 BGTZL       | Branch on Greater Than Zero Likely          | if !Rs[31] && Rs != 0 <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
-BLEZ        | Branch on Less Than or Equal to Zero        | if Rs[31] &#124;&#124; Rs == 0 <br>
-            |                                             | &nbsp;&nbsp; PC += (signed)offset
+BLEZ        | Branch on Less Than or Equal to Zero        | if Rs[31] &#124;&#124; Rs == 0 <br> &nbsp;&nbsp; PC += (signed)offset
 BLEZL       | Branch on Less Than or Equal to Zero Likely | if Rs[31] &#124;&#124; Rs == 0 <br> &nbsp;&nbsp; PC += (signed)offset <br> else <br> &nbsp;&nbsp; Ignore Next Instruction
 BLTZ        | Branch on Less Than Zero                    | if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
 BLTZAL      | Branch on Less Than Zero And Link           | GPR[31] = PC + 8 <br> if Rs[31] <br> &nbsp;&nbsp; PC += (signed)offset
@@ -31,8 +30,7 @@ BREAK       | Breakpoint Break Exception                  | See Software User's 
 CLO         | Count Leading Ones                          | Rd = NumLeadingOnes(Rs)
 CLZ         | Count Leading Zeroes                        | Rd = NumLeadingZeroes(Rs)
 COP0        | Coprocessor 0 Operation                     | See Software User's Manual
-DERET       | Return from Debug Exception                 | PC = DEPC <br>
-            |                                             | Exit Debug Mode
+DERET       | Return from Debug Exception                 | PC = DEPC <br> Exit Debug Mode
 DI          | Atomically Disable Interrupts               | Rt = Status; Status.IE = 0
 DIV         | Divide                                      | LO = (signed)Rs / (signed)Rt <br> HI = (signed)Rs % (signed)Rt
 DIVU        | Unsigned Divide                             | LO = (uns)Rs / (uns)Rt <br> HI = (uns)Rs % (uns)Rt
@@ -69,12 +67,10 @@ MSUBU       | Multiply-Subtract Unsigned                  | HI &#124; LO -= (uns
 MTC0        | Move To Coprocessor 0                       | CPR[0, n, Sel] = Rt
 MTHI        | Move To HI                                  | HI = Rs
 MTLO        | Move To LO                                  | LO = Rs
-MUL         | Multiply with register write                | HI &#124; LO = Unpredictable <br>
-            |                                             | Rd = ((signed)Rs * (signed)Rt) [31:0]
+MUL         | Multiply with register write                | HI &#124; LO = Unpredictable <br> Rd = ((signed)Rs * (signed)Rt) [31:0]
 MULT        | Integer Multiply                            | HI &#124; LO = (signed)Rs * (signed)Rd
 MULTU       | Unsigned Multiply                           | HI &#124; LO = (uns)Rs * (uns)Rd
-NOP         | No Operation                                | 
-            | (Assembler idiom for: SLL r0, r0, r0)       | 
+NOP         | No Operation                                |
 NOR         | Logical NOR                                 | Rd = ~(Rs &#124; Rt)
 OR          | Logical OR                                  | Rd = Rs &#124; Rt
 ORI         | Logical OR Immediate                        | Rt = Rs &#124; Immed
