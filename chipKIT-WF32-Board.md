@@ -1,14 +1,14 @@
-![WF32](http://retrobsd.googlecode.com/svn/wiki/images/digilent-max32.jpg)
+![WF32](https://digilentinc.com/Data/Products/CHIPKIT-WF32/chipKIT_WF32-obl-600.png)
 
-WF32 board ([schematics](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf),
-[manual](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf),
-[Eagle files](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT_Max32_bysa.zip))
+WF32 board ([schematics](https://digilentinc.com/Data/Products/CHIPKIT-WF32/chipKITWF32_sch.pdf),
+[manual](https://digilentinc.com/Data/Products/CHIPKIT-WF32/chipKIT-WF32_RM_RevB_1.pdf),
+[Eagle files](https://digilentinc.com/Data/Products/CHIPKIT-WF32/chipKIT_WF32_bysa_b.zip))
 is compatible with Arduino platform, but based on
-[http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en534177 Microchip PIC32MX795]
+[Microchip PIC32MX695](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MX695F512L)
 microcontroller.
 
 Features:
- * PIC32MX795 microcontroller 80 MHz (MIPS architecture)
+ * PIC32MX695 microcontroller 80 MHz (MIPS architecture)
  * 83 usable i/o pins
  * Compatible with Arduino Mega shields
  * MiniUSB connector with FTDI convertor to UART1
