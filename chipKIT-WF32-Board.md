@@ -1,8 +1,8 @@
-![http://retrobsd.googlecode.com/svn/wiki/images/digilent-max32.jpg]
+!(http://retrobsd.googlecode.com/svn/wiki/images/digilent-max32.jpg)
 
-WF32 board ([http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf schematics],
-[http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf manual],
-[http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT_Max32_bysa.zip Eagle files])
+WF32 board ([schematics](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf),
+[manual](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf),
+[Eagle files](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT_Max32_bysa.zip))
 is compatible with Arduino platform, but based on
 [http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en534177 Microchip PIC32MX795]
 microcontroller.
