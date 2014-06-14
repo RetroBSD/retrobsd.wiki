@@ -1,4 +1,4 @@
-!(http://retrobsd.googlecode.com/svn/wiki/images/digilent-max32.jpg)
+![WF32](http://retrobsd.googlecode.com/svn/wiki/images/digilent-max32.jpg)
 
 WF32 board ([schematics](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf),
 [manual](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf),
@@ -28,7 +28,7 @@ Two internal oscillators available: 8 MHz and 32 kHz.
 Power can be sourced from miniUSB, or from external power supply +7 ... 15 VDC.
 
 # Signals
-![http://retrobsd.googlecode.com/svn/wiki/images/max32-pinout.png]
+![Pinout](http://retrobsd.googlecode.com/svn/wiki/images/max32-pinout.png)
 
 ### PWM/Digital connector
 || *Function*              || *PIC32* || *Signal*|| *Signal*|| *PIC32* || *Function*              ||
