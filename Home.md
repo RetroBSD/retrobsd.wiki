@@ -3,7 +3,7 @@
 Contents:
   * [MIPS Instruction Set](MIPS-Instruction-Set)
 
-RetroBSD is a port of [2.11BSD](http://en.wikipedia.org/wiki/Bsd) Unix intended for embedded systems with fixed memory mapping. The current target is [http://www.microchip.com/en_US/family/pic32/ Microchip PIC32] microcontroller with 128 kbytes of RAM and 512 kbytes of Flash. PIC32 processor has [http://www.mips.com/products/cores/32-64-bit-cores/mips32-m4k/ MIPS M4K] architecture, executable data memory and flexible RAM partitioning between user and kernel modes.
+RetroBSD is a port of [2.11BSD](http://en.wikipedia.org/wiki/BSD) Unix intended for embedded systems with fixed memory mapping. The current target is [http://www.microchip.com/en_US/family/pic32/ Microchip PIC32] microcontroller with 128 kbytes of RAM and 512 kbytes of Flash. PIC32 processor has [http://www.mips.com/products/cores/32-64-bit-cores/mips32-m4k/ MIPS M4K] architecture, executable data memory and flexible RAM partitioning between user and kernel modes.
 
 Main features:
 * Small resource requirements.  RetroBSD requires only 128 kbytes of RAM to be up and running user applications.
