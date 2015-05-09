@@ -1,18 +1,15 @@
-## Target board: Digilent chipKIT Max32
+![Max32](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/digilent-max32.jpg)
 
-TODO
-
-[http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,719,895&Prod=CHIPKIT-MAX32 http://retrobsd.googlecode.com/svn/wiki/binaries/digilent-max32.jpg]
-
-Max32 board ([http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf schematics],
-[http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf manual],
-[http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT_Max32_bysa.zip Eagle files])
+[Max32 board](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,719,895&Prod=CHIPKIT-MAX32)
+([schematics](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf),
+[manual](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf),
+[files](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT_Max32_bysa.zip Eagle))
 is compatible with Arduino platform, but based on
 [http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en534177 Microchip PIC32MX795]
 microcontroller.
 
 Features:
- * PIC32MX795 microcontroller 80 MHz (MIPS architecture)
+ * [Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MX795F512L) microcontroller 80 MHz (MIPS architecture)
  * 83 usable i/o pins
  * Compatible with Arduino Mega shields
  * MiniUSB connector with FTDI convertor to UART1
@@ -31,10 +28,14 @@ A rich set of peripheral functions is available: UART, SPI, I2C, ADC, timers.
 Two internal oscillators available: 8 MHz and 32 kHz.
 Power can be sourced from miniUSB, or from external power supply +7 ... 15 VDC.
 
-= Signals =
-[http://retrobsd.googlecode.com/svn/wiki/binaries/max32-pinout.png]
+# Signals
 
-=== PWM/Digital connector ===
+![Max32 pinout](http://retrobsd.googlecode.com/svn/wiki/binaries/max32-pinout.png)
+
+### PWM/Digital connector
+
+TODO
+
 || *Function*              || *PIC32* || *Signal*|| *Signal*|| *PIC32* || *Function*              ||
 || VREF-/CVREF0/AERXD2/PMA7|| A9  (28)||    85   ||   AREF  || A10 (29)|| VREF+/CVREF+/AERXD3/PMA6||
 || TRD0                    || G13 (97)||    84   ||   GND   ||  --     || GND                     ||

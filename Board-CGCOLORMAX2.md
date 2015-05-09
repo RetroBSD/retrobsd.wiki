@@ -5,22 +5,18 @@ is a clone of famous Geoff's Colour Maximite computer](http://geoffg.net/maximit
 developed by CircuitGizmos ([Programming Tutorial](http://www.circuitgizmos.com/files/begmax.pdf)).
 
 Features:
- * [Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MZ2048ECG100) microcontroller 80 MHz (MIPS architecture)
+ * [Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MX795F512L) microcontroller 80 MHz with MIPS architecture ([datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/61156H.pdf))
  * 40 usable i/o pins
  * Compatible with Arduino shields
  * USB 2.0 controller with mini-USB connector
- * SD card connector at SPI?
- * RS-232 port (5x1 header) at UART?
- * RS-485 port (4x1 header) at UART?
- * CAN port
+ * SD card connector at SPI4
  * VGA port with color output, 480 by 432
  * PS/2 port for keyboard
- * Battery-backed Real Time Clock (RTC)
+ * Battery-backed Real Time Clock (RTC) with I2C interface
  * On-board oscillator 8 MHz
  * Power select switch: from USB or from external source
  * External power connector, 9-18 volts DC
  * One power LED and one user LED
- * User button
  * User I/O port (13x2 header)
 
 Memory:
@@ -31,47 +27,72 @@ Memory:
 A rich set of peripheral functions is available: UART, SPI, I2C, I2S, ADC, timers.
 Two internal oscillators available: 8 MHz and 32 kHz.
 
+The board also places for RS-232, RS-485 and CAN interface circuits (not populated).
+
 # Signals
 
-Connector| Pin | PIC32    | Functions
----------|-----|----------|--------------------
- J9      | 3   | B15 (44) | AN15
- J9      | 4   | E8 (18)  | INT1
- J9      | 5   | B14 (43) | AN14
- J9      | 6   | A15 (67) | INT4, SDA1
- J9      | 7   | B13 (42) | AN13
- J9      | 8   | A1 (66)  | INT3, SCL1
- J9      | 9   | B12 (41) | AN12
- J9      | 10  | E9 (19)  | INT2
- J9      | 11  | B0 (25)  | AN0
- J9      | 12  | G15 (1)  |
- J9      | 13  | B1 (24)  | AN1
- J9      | 14  | E5 (3)   |
- J9      | 15  | B2 (23)  | AN2
- J9      | 16  | C1 (6)   |
- J9      | 17  | B3 (22)  | AN3
- J9      | 18  | C2 (7)   |
- J9      | 19  | B4 (21)  | AN4
- J9      | 20  | C3 (8)   |
- J9      | 21  | B5 (20)  | AN5
- J9      | 22  | A0 (17)  |
- J13     | D0  | D8 (68)  |
- J13     | D1  | D11 (71) |
- J13     | D2  | D12 (79) |
- J13     | D3  | D4 (81)  |
- J13     | D4  | F0 (87)  |
- J13     | D5  | F1 (88)  |
- J13     | D6  | G1 (89)  |
- J13     | D7  | G0 (90)  |
- J13     | D8  | A6 (91)  |
- J13     | D9  | A7 (92)  |
- J13     | D10 | G14 (95) |
- J13     | D11 | G12 (96) |
- J13     | D12 | G13 (97) |
- J13     | D13 | E4 (100) |
- J13     | A0  | B8 (32)  | AN8
- J13     | A1  | B9 (33)  | AN9
- J13     | A2  | B10 (34) | AN10
- J13     | A3  | B11 (35) | AN11
- J13     | A4  | B7 (27)  | AN7
- J13     | A5  | B6 (26)  | AN6
+### LEDs
+
+  LED   | PIC32    | Color
+--------|----------|-------
+ LED_D4 | RE0 (93) | Green
+ LED_D5 | RE1 (94) | Blue
+
+### Connector J9
+
+ Pin | PIC32     | Functions
+-----|-----------|--------------------
+ 3   | RB15 (44) | AN15
+ 4   | RE8 (18)  | INT1
+ 5   | RB14 (43) | AN14
+ 6   | RA15 (67) | INT4, SDA1
+ 7   | RB13 (42) | AN13
+ 8   | RA1 (66)  | INT3, SCL1
+ 9   | RB12 (41) | AN12
+ 10  | RE9 (19)  | INT2
+ 11  | RB0 (25)  | AN0
+ 12  | RG15 (1)  |
+ 13  | RB1 (24)  | AN1
+ 14  | RE5 (3)   |
+ 15  | RB2 (23)  | AN2
+ 16  | RC1 (6)   |
+ 17  | RB3 (22)  | AN3
+ 18  | RC2 (7)   |
+ 19  | RB4 (21)  | AN4
+ 20  | RC3 (8)   |
+ 21  | RB5 (20)  | AN5
+ 22  | RA0 (17)  |
+
+### Connector J13
+
+ Pin | PIC32     | Functions
+-----|-----------|--------------------
+ D0  | RD8 (68)  |
+ D1  | RD11 (71) |
+ D2  | RD12 (79) |
+ D3  | RD4 (81)  |
+ D4  | RF0 (87)  |
+ D5  | RF1 (88)  |
+ D6  | RG1 (89)  |
+ D7  | RG0 (90)  |
+ D8  | RA6 (91)  |
+ D9  | RA7 (92)  |
+ D10 | RG14 (95) |
+ D11 | RG12 (96) |
+ D12 | RG13 (97) |
+ D13 | RE4 (100) |
+ A0  | RB8 (32)  | AN8
+ A1  | RB9 (33)  | AN9
+ A2  | RB10 (34) | AN10
+ A3  | RB11 (35) | AN11
+ A4  | RB7 (27)  | AN7
+ A5  | RB6 (26)  | AN6
+
+### Battery backed clock
+
+Chip DS1307 with I2C interface is connected to port SCL2/SDA2.
+
+ Signal | PIC32
+--------|---------
+ SCL2   | RA2 (58)
+ SDA2   | RA3 (59)
