@@ -4,9 +4,7 @@
 ([schematics](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_bysa_sch.pdf),
 [manual](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT%20Max32_rm.pdf),
 [files](http://www.digilentinc.com/Data/Products/CHIPKIT-MAX32/chipKIT_Max32_bysa.zip Eagle))
-is compatible with Arduino platform, but based on
-[http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en534177 Microchip PIC32MX795]
-microcontroller.
+is am Arduino compatible board, based on Microchip PIC32MX795 microcontroller.
 
 Features:
  * [Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MX795F512L) microcontroller 80 MHz (MIPS architecture)
@@ -30,7 +28,7 @@ Power can be sourced from miniUSB, or from external power supply +7 ... 15 VDC.
 
 # Signals
 
-![Max32 pinout](http://retrobsd.googlecode.com/svn/wiki/binaries/max32-pinout.png)
+![Max32 pinout](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/max32-pinout.png)
 
 ### PWM/Digital connector
 
@@ -149,12 +147,12 @@ Notes:
 
 = SD card shield =
 For SD and micro-SD cards, a
-[http://makerstudio.cc/index.php?main_page=product_info&cPath=39&products_id=318 MakerStudio SD Card Shield]
+[MakerStudio SD Card Shield](http://makerstudio.cc/index.php?main_page=product_info&cPath=39&products_id=318)
 is recommended
-([http://retrobsd.googlecode.com/svn/wiki/binaries/makerstudio-sd-card-shield-v1.1-sch.pdf User Guide],
-[http://retrobsd.googlecode.com/svn/wiki/binaries/makerstudio-sd-card-shield-r1.1-guide.pdf schematic]).
+([User Guide](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-card-shield-v1.1-sch.pdf),
+[schematic](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-card-shield-r1.1-guide.pdf)).
 
-[http://makerstudio.cc/index.php?main_page=product_info&cPath=39&products_id=318 http://retrobsd.googlecode.com/svn/wiki/binaries/makerstudio-sd-shield.jpg]
+![SD shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-shield.jpg)
 
 List of connections:
 || *Max32* || *Signal*   || *SD/MMC board* ||
@@ -165,12 +163,17 @@ List of connections:
 
 You can use only one card (either SD or micro-SD) on MakerStudio shield,
 alternatively selected by SW1 switch.
-[http://arduino.cc/en/Main/ArduinoEthernetShield Arduino Ethernet shield R3] or
-[http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD chipKIT WiFi shield]
+[shield R3](http://arduino.cc/en/Main/ArduinoEthernetShield Arduino Ethernet) or
+[chipKIT WiFi shield](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
 would work as well: they have essentially the same connection schematics for micro-SD card.
 
-[http://arduino.cc/en/Main/ArduinoEthernetShield http://retrobsd.googlecode.com/svn/wiki/binaries/arduino-ethernet-shield-v3.jpg]
-[http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD http://retrobsd.googlecode.com/svn/wiki/binaries/chipkit-wifi-shield.jpg]
+![Ethernet shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/arduino-ethernet-shield-v3.jpg)
+
+[Link](http://arduino.cc/en/Main/ArduinoEthernetShield)
+
+![WiFi shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/chipkit-wifi-shield.jpg)
+
+[Link](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
 
 In case you need two cards, use a second shield, with a minor modification:
 cut the line between U1 and pin 4 of a digital connector, and solder it
