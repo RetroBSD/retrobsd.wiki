@@ -1,7 +1,7 @@
 ![CGCOLORMAX2](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/colormax2.jpg)
 
 [CGCOLORMAX2](http://www.circuitgizmos.com/products/cgcolormax2/cgcolormax2.shtml)
-is a clone of famous Geoff's Colour Maximite computer](http://geoffg.net/maximite.html),
+is a clone of famous [Geoff's Colour Maximite computer](http://geoffg.net/maximite.html),
 developed by CircuitGizmos ([Programming Tutorial](http://www.circuitgizmos.com/files/begmax.pdf)).
 
 Features:
