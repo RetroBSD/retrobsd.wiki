@@ -17,6 +17,7 @@ Features:
  * Power select switch: from USB or from external source
  * External power connector, 9-18 volts DC
  * One power LED and one user LED
+ * User button
  * User I/O port (13x2 header)
 
 Memory:
@@ -27,7 +28,7 @@ Memory:
 A rich set of peripheral functions is available: UART, SPI, I2C, I2S, ADC, timers.
 Two internal oscillators available: 8 MHz and 32 kHz.
 
-The board also places for RS-232, RS-485 and CAN interface circuits (not populated).
+The board also has places for RS-232, RS-485 and CAN interface circuits (not populated).
 
 # Signals
 
@@ -40,28 +41,21 @@ The board also places for RS-232, RS-485 and CAN interface circuits (not populat
 
 ### Connector J9
 
- Pin | PIC32     | Functions
------|-----------|--------------------
- 3   | RB15 (44) | AN15
- 4   | RE8 (18)  | INT1
- 5   | RB14 (43) | AN14
- 6   | RA15 (67) | INT4, SDA1
- 7   | RB13 (42) | AN13
- 8   | RA1 (66)  | INT3, SCL1
- 9   | RB12 (41) | AN12
- 10  | RE9 (19)  | INT2
- 11  | RB0 (25)  | AN0
- 12  | RG15 (1)  |
- 13  | RB1 (24)  | AN1
- 14  | RE5 (3)   |
- 15  | RB2 (23)  | AN2
- 16  | RC1 (6)   |
- 17  | RB3 (22)  | AN3
- 18  | RC2 (7)   |
- 19  | RB4 (21)  | AN4
- 20  | RC3 (8)   |
- 21  | RB5 (20)  | AN5
- 22  | RA0 (17)  |
+ Function | PIC32     | Pin | Pin | PIC32     | Function
+----------|-----------|-----|-----|-----------|-----------
+ Ground   |           | 1   | 2   |           | Ground
+ AN15     | RB15 (44) | 3   | 4   | RE8 (18)  | INT1
+ AN14     | RB14 (43) | 5   | 6   | RA15 (67) | INT4, SDA1
+ AN13     | RB13 (42) | 7   | 8   | RA1 (66)  | INT3, SCL1
+ AN12     | RB12 (41) | 9   | 10  | RE9 (19)  | INT2
+ AN0      | RB0 (25)  | 11  | 12  | RG15 (1)  |
+ AN1      | RB1 (24)  | 13  | 14  | RE5 (3)   |
+ AN2      | RB2 (23)  | 15  | 16  | RC1 (6)   |
+ AN3      | RB3 (22)  | 17  | 18  | RC2 (7)   |
+ AN4      | RB4 (21)  | 19  | 20  | RC3 (8)   |
+ AN5      | RB5 (20)  | 21  | 22  | RA0 (17)  |
+ +5V      |           | 23  | 24  |           | +3.3V
+ Ground   |           | 25  | 26  |           | Ground
 
 ### Connector J13
 
