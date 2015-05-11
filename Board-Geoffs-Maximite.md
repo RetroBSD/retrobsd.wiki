@@ -1,6 +1,6 @@
 ![Maximite](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/maximite-color.jpg)
 
-[Maximite](http://geoffg.net/maximite.html),
+[Maximite](http://geoffg.net/maximite.html)
 is a small single-chip BASIC computer, developed by Geoff Graham
 ([schematics](http://geoffg.net/Images/Maximite/ColourMM%20Schematic%20(large).png)).
 
@@ -28,7 +28,7 @@ Memory:
 A notable drawback of Maximite is that none of UART or SPI ports is available
 on external connectors.
 
-# CGCOLORMAX2 board
+# CGcolormax2 board
 
 ![CGCOLORMAX2](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/colormax2.jpg)
 
@@ -44,8 +44,8 @@ The board has space for RS-232, RS-485 and CAN interface circuits (not populated
 
  Component      | PIC32
 ----------------|----------
- LED_D4 - green | RE0 (93)
- LED_D5 - blue  | RE1 (94)
+ LED_D4 (green) | RE0 (93)
+ LED_D5 (blue)  | RE1 (94)
  Button         | C13 (73)
 
 ### Connector J9
