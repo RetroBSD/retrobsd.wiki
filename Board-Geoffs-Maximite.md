@@ -1,8 +1,8 @@
-![CGCOLORMAX2](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/colormax2.jpg)
+![Maximite](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/maximite-color.jpg)
 
-[CGCOLORMAX2](http://www.circuitgizmos.com/products/cgcolormax2/cgcolormax2.shtml)
-is a clone of famous [Geoff's Colour Maximite computer](http://geoffg.net/maximite.html),
-developed by CircuitGizmos ([Programming Tutorial](http://www.circuitgizmos.com/files/begmax.pdf)).
+[Maximite](http://geoffg.net/maximite.html),
+is a small single-chip BASIC computer, developed by Geoff Graham
+([schematics](http://geoffg.net/Images/Maximite/ColourMM%20Schematic%20(large).png)).
 
 Features:
  * [Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MX795F512L) microcontroller 80 MHz with MIPS architecture ([datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/61156H.pdf))
@@ -25,19 +25,28 @@ Memory:
  * 12 kbytes of additional boot Flash memory
  * 128 kbytes of RAM
 
-A rich set of peripheral functions is available: UART, SPI, I2C, I2S, ADC, timers.
-Two internal oscillators available: 8 MHz and 32 kHz.
+A notable drawback of Maximite is that none of UART or SPI ports is available
+on external connectors.
 
-The board also has places for RS-232, RS-485 and CAN interface circuits (not populated).
+# CGCOLORMAX2 board
+
+![CGCOLORMAX2](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/colormax2.jpg)
+
+[CGCOLORMAX2](http://www.circuitgizmos.com/products/cgcolormax2/cgcolormax2.shtml)
+is a clone of Maximite developed by CircuitGizmos
+([Programming Tutorial](http://www.circuitgizmos.com/files/begmax.pdf)).
+
+The board has space for RS-232, RS-485 and CAN interface circuits (not populated).
 
 # Signals
 
-### LEDs
+### LEDs and button
 
-  LED   | PIC32    | Color
---------|----------|-------
- LED_D4 | RE0 (93) | Green
- LED_D5 | RE1 (94) | Blue
+ Component      | PIC32
+----------------|----------
+ LED_D4 - green | RE0 (93)
+ LED_D5 - blue  | RE1 (94)
+ Button         | C13 (73)
 
 ### Connector J9
 
