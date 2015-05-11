@@ -11,7 +11,7 @@ Features:
  * 31 usable i/o pins
  * Compatible with Arduino shields
  * USB OTG controller with mini-USB connector
- * SD card connector at SPI4
+ * SD card connector at SPI3
  * On-board crystal 8 MHz
  * RTC crystal 32768Hz
  * Automatic power select: from USB or from external source
@@ -19,7 +19,9 @@ Features:
  * One power LED and one user LED
  * User button
  * Reset button
- * User I/O port (13x2 header, Maximite compatible)
+ * User GPIO port (13x2 header, Maximite compatible)
+ * UEXT port for external UART/SPI/I2C peripheral
+ * EXT1 port for Video/keyboard/sound
  * Li-Po charger for Lithium Polimer battery
  * Industrial temperature range -25C+85C
 
@@ -55,8 +57,8 @@ Signal|  PIC32    | Function
  D4   | RE4  (64) | GPIO-12
  D3   | RE3  (63) | GPIO-10
  D2   | RE2  (62) | GPIO-8
- D1   | RE1  (61) | GPIO-6
- D0   | RE0  (60) | GPIO-4
+ D1   | RE1  (61), RB14 (29) | GPIO-6, U5TX
+ D0   | RE0  (60), RB8  (21) | GPIO-4, U5RX
 
 ### Analog connector
 
@@ -102,7 +104,7 @@ UEXT | PIC32      | Function
   9  |  RD1  (49) | SCK3, D13, GPIO-3, SD card
   10 |  RB11 (24) | D8, GPIO-20, TDO
 
-### Video/keyboard connector
+### Video/keyboard/sound connector
 
 EXT1 | PIC32      | Function
 -----|------------|--------
@@ -119,17 +121,17 @@ EXT1 | PIC32      | Function
 
 # UART and SPI pins
 
- UART         | SPI  | PIC32     | Connector
---------------|------|-----------|-----------
- U1RX (U1ARX) | SDI3 | RD2 (50)  | D12, GPIO-5, SD card
- U1TX (U1ATX) | SDO3 | RD3 (51)  | D11, GPIO-7, SD card
- U3RX (U2ARX) | SDI2 | RG7 (5)   |
- U3TX (U2ATX) | SDO2 | RG8 (6)   | EXT1-7, VIDEO
- U2RX (U3ARX) | SDI4 | RF4 (31)  | UEXT-4
- U2TX (U3ATX) | SDO4 | RF5 (32)  | UEXT-3
- U4RX (U1BRX) | --   | RD9 (43)  | SDA1, UEXT-6
- U4TX (U1BTX) | SCK3 | RD1 (49)  | D13, GPIO-3, SD card
- U6RX (U2BRX) | --   | RG9 (8)   | EXT1-5, VGA_HSYNC
- U6TX (U2BTX) | SCK2 | RG6 (4)   |
- U5RX (U3BRX) | --   | RB8 (21)  |
- U5TX (U3BTX) | SCK4 | RB14 (29) |
+ UART         | SPI  | PIC32      | Connector
+--------------|------|------------|-----------
+ U1RX (U1ARX) | SDI3 | RD2  (50)  | D12, GPIO-5, SD card
+ U1TX (U1ATX) | SDO3 | RD3  (51)  | D11, GPIO-7, SD card
+ U3RX (U2ARX) | SDI2 | RG7  (5)   |
+ U3TX (U2ATX) | SDO2 | RG8  (6)   | EXT1-7, VIDEO
+ U2RX (U3ARX) | SDI4 | RF4  (31)  | UEXT-4
+ U2TX (U3ATX) | SDO4 | RF5  (32)  | UEXT-3
+ U4RX (U1BRX) | --   | RD9  (43)  | SDA1, UEXT-6
+ U4TX (U1BTX) | SCK3 | RD1  (49)  | D13, GPIO-3, SD card
+ U6RX (U2BRX) | --   | RG9  (8)   | EXT1-5, VGA_HSYNC
+ U6TX (U2BTX) | SCK2 | RG6  (4)   |
+ U5RX (U3BRX) | --   | RB8  (21), RE0 (60) | D0, GPIO-4
+ U5TX (U3BTX) | SCK4 | RB14 (29), RE1 (61) | D1, GPIO-6
