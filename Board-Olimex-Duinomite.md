@@ -72,7 +72,7 @@ Signal|  PIC32    | Function
 ### GPIO connector
 
  PIC32     | Pin | Pin | PIC32
------------|-----------|---------
+-----------|-----|-----|---------
  Ground    | 1   | 2   | Ground
  RD1  (49) | 3   | 4   | RE0  (60)
  RD2  (50) | 5   | 6   | RE1  (61)
@@ -87,7 +87,7 @@ Signal|  PIC32    | Function
  +5V       | 23  | 24  | +3.3V
  Ground    | 25  | 26  | Ground
 
-### UEXT connectors
+### UEXT connector
 
 UEXT | PIC32      | Function
 -----|------------|--------
@@ -101,6 +101,8 @@ UEXT | PIC32      | Function
   8  |  RD3  (51) | SDO3, D11, GPIO-7, SD card
   9  |  RD1  (49) | SCK3, D13, GPIO-3, SD card
   10 |  RB11 (24) | D8, GPIO-20, TDO
+
+### Video/keyboard connector
 
 EXT1 | PIC32      | Function
 -----|------------|--------
