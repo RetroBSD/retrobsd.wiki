@@ -32,58 +32,58 @@ Power can be sourced from miniUSB, or from external power supply +7 ... 15 VDC.
 
 ### PWM/Digital connector
 
- Function                | PIC32  |Signal|Signal| PIC32  | Function
--------------------------|--------|------|------|--------|----------------------
- VREF-/CVREF0/AERXD2/PMA7|A9  (28)|  85  | AREF |A10 (29)| VREF+/CVREF+/AERXD3/PMA6
- TRD0                    |G13 (97)|  84  | GND  | --     | GND
- TRD1                    |G12 (96)|  83  | 13   |A3  (59)| SDA2, LED
- TRD2                    |G14 (95)|  82  | 12   |A2  (58)| SCL2
- TRD3                    |A7  (92)|  81  | 11   |C4  (9) | T5CK/SDI1
- TRCLK                   |A6  (91)|  80  | 10   |D4  (81)| OC5/PMWR/CN13
- C2RX/PMD8               |G0  (90)|  79  | 9    |D3  (78)| OC4
- C2TX/ETXERR/PMD9        |G1  (89)|  78  | 8    |D12 (79)| ETXD2/IC5/PMD12
- ETXCLK/PMD15/CN16       |D7  (84)|  77  | 7    |E9  (19)| AERXD1/INT2
- ETXD3/PMD13/CN19        |D13 (80)|  76  | 6    |D2  (77)| OC3
- SOSCI/CN1               |C13 (73)|  75  | 5    |D1  (76)| OC2
- SS1/IC2                 |D9  (69)|  74  | 4    |C14 (74)| SOSCO/T1CK/CN0
- TDO                     |A5  (61)|  73  | 3    |D0  (72)| SDO1/OC1/INT0
- TDI                     |A4  (60)|  72  | 2    |E8  (18)| AERXD0/INT1
- TCK                     |A1  (38)|  71  | 1    |F8  (53)| SCL1A/SDO1A/U1ATX
- TMS                     |A0  (17)|  70  | 0    |F2  (52)| SDA1A/SDI1A/U1ARX
+ Function | PIC32  |Signal|Signal| PIC32  | Function
+----------|--------|------|------|--------|-------------------
+ VREF-    |A9  (28)|  85  | AREF |A10 (29)| VREF+
+          |G13 (97)|  84  | GND  | --     | GND
+          |G12 (96)|  83  | 13   |A3  (59)| SDA2, LED
+          |G14 (95)|  82  | 12   |A2  (58)| SCL2
+          |A7  (92)|  81  | 11   |C4  (9) | SDI1
+          |A6  (91)|  80  | 10   |D4  (81)|
+          |G0  (90)|  79  | 9    |D3  (78)|
+          |G1  (89)|  78  | 8    |D12 (79)|
+          |D7  (84)|  77  | 7    |E9  (19)| INT2
+          |D13 (80)|  76  | 6    |D2  (77)|
+ SOSCI    |C13 (73)|  75  | 5    |D1  (76)|
+          |D9  (69)|  74  | 4    |C14 (74)| SOSCO/
+ TDO      |A5  (61)|  73  | 3    |D0  (72)| SDO1, INT0
+ TDI      |A4  (60)|  72  | 2    |E8  (18)| INT1
+ TCK      |A1  (38)|  71  | 1    |F8  (53)| SCL1A, SDO1A, U1ATX
+ TMS      |A0  (17)|  70  | 0    |F2  (52)| SDA1A, SDI1A, U1ARX
 
 ### Communication connector
 
  Signal | PIC32    | Function
 --------|----------|----------
- TX3 14 | F13 (39) | AC1TX/SCK3A/U3BTX/U3ARTS
- RX3 15 | F12 (40) | AC1RX/SS3A/U3BRX/U3ACTS
- TX2 16 | F5  (50) | SCL3A/SDO3A/U3ATX/PMA8/CN18
- RX2 17 | F4  (49) | SDA3A/SDI3A/U3ARX/PMA9/CN17
- TX1 18 | D15 (48) | AETXD1/SCK1A/U1BTX/U1ARTS/CN21
- RX1 19 | D14 (47) | AETXD0/SS1A/U1BRX/U1ACTS/CN20
- SDA 20 | A15 (67) | AETXEN/SDA1/INT4
- SCL 21 | A14 (66) | AETXCLK/SCL1/INT3
+ TX3 14 | F13 (39) | SCK3A
+ RX3 15 | F12 (40) |
+ TX2 16 | F5  (50) | SCL3A, SDO3A
+ RX2 17 | F4  (49) | SDA3A, SDI3A
+ TX1 18 | D15 (48) | SCK1A
+ RX1 19 | D14 (47) |
+ SDA 20 | A15 (67) | SDA1, INT4
+ SCL 21 | A14 (66) | SCL1, INT3
 
 ### Digital connector
 
- Function                                               | PIC32   |Signal |Signal | PIC32    | Function
---------------------------------------------------------|---------|-------|-------|----------|----------------
- T3CK/AC2TX                                             | C2  (7) | 22    | 23    | C3  (8)  | T4CK/AC2RX
- VBUS (note useable as I/O)                             |VBUS (54)| 24    | 25    | F3  (51) | USBID
- D-                                                     | G3  (56)| 26    | 27    | G2  (57) | D+
- AERXERR                                                | G15 (1) | 28    | 29 {3}| G7  (11) | ECRX/SDA2/SDI2A/U2ARX/PMA4/CN9
- PMD7                                                   | E7  (5) | 30    | 31    | E6  (4)  | PMD6
- PMD5                                                   | E5  (3) | 32    | 33    | E4 (100) | PMD4
- PMD3                                                   | E3  (99)| 34    | 35    | E2  (98) | PMD2
- PMD1                                                   | E1  (94)| 36    | 37    | E0  (93) | PMD0
- SCK1/IC3/PMCS2/PMA15                                   | D10 (70)| 38    | 39    | D5  (82) | PMRD/CN14
- EREXERR/AETXERR/PMA12                                  | B11 (35)| 40 {a}| 41 {b}| B13 (42) | ERXD1/AECOL/PMA10
- ERXD0/AECRS/PMA11                                      | B12 (41)| 42 {c}| 43 {4}| G8  (12) | ERXDV/AERXDV/ECRSDV/AECRSDV/SCL2A/SDO2A/U2ATX/PMA3/CN10
- VREF+/CVREF+/AERXD3/PMA6                               | A10 (29)| 44    | 45    | F0  (87) | C1RX/ETXD1/PMD11
- C1TX/ETXD0/RMD10                                       | F1  (88)| 46    | 47    | D6  (83) | ETXEN/PMD14/CN15
- RTCC/EMDIO/AEMDIO/IC1                                  | D8  (68)| 48    | 49    | D11 (71) | EMDC/AEMDC/IC4/PMCS1/PMA14
- ERXDV/AERXDV/ECRSDV/AECRSDV/SCL2A/SDO2A/U2ATX/PMA3/CN10| G8  (12)| 50 {1}| 51 {5}| G7  (11) | ECRX/SDA2/SDI2A/U2ARX/PMA4/CN9
- ECOL/SCK2A/U2BTX/U2ARTS/PMA5/CN8                       | G6  (10)| 52 {2}| 53 {6}| G9  (14) | ERXCLK/AERXCLK/EREFCLK/AEREFCLK/SS2A/U2BRX/U2ACTS/PMA2/CN11
+ Function            | PIC32   |Signal |Signal | PIC32    | Function
+---------------------|---------|-------|-------|----------|----------------
+                     | C2  (7) | 22    | 23    | C3  (8)  |
+                     |VBUS (54)| 24    | 25    | F3  (51) |
+                     | G3  (56)| 26    | 27    | G2  (57) |
+                     | G15 (1) | 28    | 29 {3}| G7  (11) | SDA2, SDI2A, U2ARX
+                     | E7  (5) | 30    | 31    | E6  (4)  |
+                     | E5  (3) | 32    | 33    | E4 (100) |
+                     | E3  (99)| 34    | 35    | E2  (98) |
+                     | E1  (94)| 36    | 37    | E0  (93) |
+ SCK1                | D10 (70)| 38    | 39    | D5  (82) |
+                     | B11 (35)| 40 {a}| 41 {b}| B13 (42) |
+                     | B12 (41)| 42 {c}| 43 {4}| G8  (12) | SCL2A, SDO2A, U2ATX
+ VREF+               | A10 (29)| 44    | 45    | F0  (87) |
+                     | F1  (88)| 46    | 47    | D6  (83) |
+                     | D8  (68)| 48    | 49    | D11 (71) |
+ SCL2A, SDO2A, U2ATX | G8  (12)| 50 {1}| 51 {5}| G7  (11) | SDA2, SDI2A, U2ARX
+ SCK2A, U2BTX        | G6  (10)| 52 {2}| 53 {6}| G9  (14) | U2BRX
 
 Notes:
  * {1} Also JP3, JP4
@@ -100,22 +100,22 @@ Notes:
 
  Signal | PIC32    | Function
 --------|----------|----------
- A0     | B0  (25) | PGED1/CN2
- A1     | B1  (24) | PGEC1/CN3
- A2     | B2  (23) | C2IN-/CN4
- A3     | B3  (22) | C2IN+/CN5
- A4     | B4  (21) | C1IN-/CN6
- A5     | B5  (20) | C1IN+/VBUSON/CN7
- A6     | B6  (26) | PGEC2/OCFA
- A7     | B7  (27) | PGED2/
- A8     | B8  (32) | C1OUT
- A9     | B9  (33) | C2OUT
- A10    | B10 (34) | CVREFOUT/PMA13
- A11 {7}| B11 (35) | EREXERR/AETXERR/PMA12
- A12 {8}| B12 (41) | ERXD0/AECRS/PMA11
- A13 {9}| B13 (42) | ERXD1/AECOL/PMA10
- A14    | B14 (43) | ERXD2/AETXD3/PMALH/PMA1
- A15    | B15 (44) | ERXD3/AETXD2/OCFB/PMALL/PMA0/CN12
+ A0     | B0  (25) | PGED1
+ A1     | B1  (24) | PGEC1
+ A2     | B2  (23) |
+ A3     | B3  (22) |
+ A4     | B4  (21) |
+ A5     | B5  (20) |
+ A6     | B6  (26) | PGEC2
+ A7     | B7  (27) | PGED2
+ A8     | B8  (32) |
+ A9     | B9  (33) |
+ A10    | B10 (34) |
+ A11 {7}| B11 (35) |
+ A12 {8}| B12 (41) |
+ A13 {9}| B13 (42) |
+ A14    | B14 (43) |
+ A15    | B15 (44) |
 
 Notes:
  * {7} Also 40
