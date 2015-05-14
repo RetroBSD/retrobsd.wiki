@@ -49,7 +49,7 @@ Signal|  PIC32    | Function
  D12  | RD2  (50) | GPIO-5, SDA3, SDI3, U1RX
  D11  | RD3  (51) | GPIO-7, SCL3, SDO3, U1TX
  D10  | RD11 (45) | GPIO-9, INT4
- D9   | RB12 (27) | GPIO-22, TCK
+ D9   | RB12 (27) | GPIO-22, TCK, LED2
  D8   | RB11 (24) | GPIO-20, TDO
  D7   | RE7  (3)  | GPIO-18
  D6   | RE6  (2)  | GPIO-16
@@ -118,6 +118,14 @@ EXT1 | PIC32      | Function
   8  |  RD0  (46) | SOUND
   9  |  --        | +5v
   10 |  --        | VGA_GND
+
+# LEDs and button
+
+         | PIC32      | Function
+---------|------------|--------
+  LED1   |  RB15 (30) | Green
+  LED2   |  RB12 (27) | Yellow, D9, GPIO-22
+  Button |  RD8  (42) | Load firmware mode
 
 # UART and SPI pins
 
