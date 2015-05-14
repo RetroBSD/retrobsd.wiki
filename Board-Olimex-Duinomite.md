@@ -125,7 +125,7 @@ EXT1 | PIC32      | Function
 ---------|------------|--------
   LED1   |  RB15 (30) | Green
   LED2   |  RB12 (27) | Yellow, D9, GPIO-22
-  Button |  RD8  (42) | Load firmware mode
+  Button |  RD8  (42) | Active low
 
 # UART and SPI pins
 
