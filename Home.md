@@ -13,3 +13,9 @@ Main features:
 * Development system on-board.  It is possible to have C compiler in the system, and to recompile the user application (or the whole operating system) when needed.
 
 Visit [RetroBSD.org](http://retrobsd.org) for documentation and forum discussions.
+
+Boards:
+ * [Fubarino SD board](Board-Fubarino-SD)
+ * [Olimex Duinomite board](Board-Olimex-Duinomite)
+ * [chipKIT Max32 board](Board-Digilent-Max32)
+ * [Geoff's Maximite computer and CGCOLORMAX2 board](Board-Geoffs-Maximite)
