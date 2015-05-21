@@ -38,6 +38,8 @@ Power can be sourced from miniUSB, or from external power supply +2.3V ... 15 VD
 
 # Signals
 
+![Fubarino](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/fubarino-pinout.png)
+
 ### Connectors
 Function         | PIC32 | Signal | Signal   | PIC32 | Function
 -----------------|-------|--------|----------|-------|---------
