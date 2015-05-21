@@ -31,7 +31,7 @@ Two internal oscillators available: 8 MHz and 32 kHz.
 Power can be sourced from miniUSB, or from external power supply +2.3V ... 15 VDC.
 
 # Documentation and resources
- * [Manual](https://github.com/fubarino/fubarino.github.com/blob/master/sd/docs/FubarinoSDURefManual.pdf)
+ * [Manual](https://github.com/fubarino/fubarino.github.com/raw/master/sd/docs/FubarinoSDURefManual.pdf)
  * [Schematic](https://github.com/fubarino/fubarino.github.com/raw/master/sd/v1.5/Fubarino_SD_v15_sch.pdf)
  * [Eagle library](https://github.com/EmbeddedMan/SchmalzHausEagleLibs)
  * [Bootloader](https://github.com/chipKIT32/PIC32-avrdude-bootloader/raw/master/BootloadersCurrent-hex/Fubarino-SD_1_5.hex)
