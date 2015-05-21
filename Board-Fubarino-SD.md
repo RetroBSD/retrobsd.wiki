@@ -8,12 +8,12 @@ Features:
  * 45 available i/o pins, most 5V tolerant
  * 15 analog inputs (10-bit), 0V to 3.3V voltage range
  * 5 output PWM pins
- * Micro SD card connector at SPI2
- * USB 2.0 OTG controller with mini-USB connector
- * USB bootloader
  * 6 hardware serial ports (UARTs)
  * 3 hardware SPI ports
  * 4 hardware I2C ports
+ * Micro SD card connector at SPI2
+ * USB 2.0 OTG controller with mini-USB connector
+ * USB bootloader
  * On-board oscillator 8 MHz
  * One user LED
  * One user button
