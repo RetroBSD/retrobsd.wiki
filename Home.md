@@ -1,8 +1,5 @@
 ## About RetroBSD Project
 
-Contents:
-  * [MIPS Instruction Set](MIPS-Instruction-Set)
-
 RetroBSD is a port of [2.11BSD](http://en.wikipedia.org/wiki/BSD) Unix intended for embedded systems with fixed memory mapping. The current target is [Microchip PIC32](http://www.microchip.com/pagehandler/en-us/family/32bit/) microcontroller with 128 kbytes of RAM and 512 kbytes of Flash. PIC32 processor has [MIPS M4K](http://www.imgtec.com/mips/classic/) architecture, executable data memory and flexible RAM partitioning between user and kernel modes.
 
 Main features:
@@ -12,6 +9,8 @@ Main features:
 * Real multitasking.  Standard POSIX API is implemented (fork, exec, wait4 etc).
 * Development system on-board.  It is possible to have C compiler in the system, and to recompile the user application (or the whole operating system) when needed.
 
+[![Download](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/download-retrobsd-button.png)](http://retrobsd.org/wiki/autobuild.php)
+
 Visit [RetroBSD.org](http://retrobsd.org) for documentation and forum discussions.
 
 Boards:
@@ -19,3 +18,6 @@ Boards:
  * [Olimex Duinomite board](Board-Olimex-Duinomite)
  * [chipKIT Max32 board](Board-chipKIT-Max32)
  * [Geoff's Maximite computer and CGCOLORMAX2 board](Board-Geoffs-Maximite)
+
+Technical docs:
+  * [MIPS Instruction Set](MIPS-Instruction-Set)
