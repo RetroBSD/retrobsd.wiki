@@ -10,7 +10,7 @@ Features:
  * Compatible with Arduino shields
  * USB 2.0 controller with mini-USB connector
  * SD card connector at SPI4
- * VGA port with color output, 480 by 432
+ * VGA port with monochrome output, 480 by 432
  * PS/2 port for keyboard
  * Battery-backed Real Time Clock (RTC) with I2C interface
  * On-board oscillator 8 MHz
