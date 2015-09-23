@@ -179,9 +179,9 @@ List of connections:
 [chipKIT WiFi shield](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
 would work as well: they have essentially the same connection schematics for micro-SD card.
 
-![[Ethernet shield](http://arduino.cc/en/Main/ArduinoEthernetShield)](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/arduino-ethernet-shield-v3.jpg)
+![Ethernet shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/arduino-ethernet-shield-v3.jpg)
 
-[Link](http://arduino.cc/en/Main/ArduinoEthernetShield)
+[![Ethernet shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/arduino-ethernet-shield-v3.jpg)](http://arduino.cc/en/Main/ArduinoEthernetShield)
 
 ![WiFi shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/chipkit-wifi-shield.jpg)
 
