@@ -163,7 +163,7 @@ is recommended
 You can use only one card (either SD or micro-SD) on MakerStudio shield,
 alternatively selected by SW1 switch.
 
-![SD shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-shield.jpg)
+[![SD shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-shield.jpg)](http://makerstudio.cc/index.php?main_page=product_info&cPath=39&products_id=318)
 
 List of connections:
 
