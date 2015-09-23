@@ -174,6 +174,7 @@ List of connections:
  52    | RG6 - SCK2  | CLK
  51    | RG7 - SDI2  | DO
 
+# Ethernet and WiFi shields
 
 [Arduino Ethernet shield R3](http://arduino.cc/en/Main/ArduinoEthernetShield) or
 [chipKIT WiFi shield](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
