@@ -186,11 +186,3 @@ would work as well: they have essentially the same connection schematics for mic
 
 [Link](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
 
-In case you need two cards, use a second shield, with a minor modification:
-cut the line between U1 and pin 4 of a digital connector, and solder it
-to pin 5 of the same connector. In this case you can use the pic32 port RD1
-as chip select signal for the second SD shield:
-
- Max32 | Signal     | SD/MMC board
--------|------------|-----------------
-  5    | RD1 - /CS1 | CS card1
