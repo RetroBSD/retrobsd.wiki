@@ -160,6 +160,8 @@ For SD and micro-SD cards, a
 is recommended
 ([User Guide](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-card-shield-v1.1-sch.pdf),
 [schematic](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-card-shield-r1.1-guide.pdf)).
+You can use only one card (either SD or micro-SD) on MakerStudio shield,
+alternatively selected by SW1 switch.
 
 ![SD shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/makerstudio-sd-shield.jpg)
 
@@ -172,9 +174,8 @@ List of connections:
  52    | RG6 - SCK2  | CLK
  51    | RG7 - SDI2  | DO
 
-You can use only one card (either SD or micro-SD) on MakerStudio shield,
-alternatively selected by SW1 switch.
-[shield R3](http://arduino.cc/en/Main/ArduinoEthernetShield Arduino Ethernet) or
+
+[Arduino Ethernet shield R3](http://arduino.cc/en/Main/ArduinoEthernetShield) or
 [chipKIT WiFi shield](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
 would work as well: they have essentially the same connection schematics for micro-SD card.
 
@@ -185,4 +186,3 @@ would work as well: they have essentially the same connection schematics for mic
 ![WiFi shield](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/chipkit-wifi-shield.jpg)
 
 [Link](http://www.digilentinc.com/Products/Detail.cfm?NavPath=2,892,1037&Prod=CHIPKIT-WIFI-SHIELD)
-
