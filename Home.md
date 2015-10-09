@@ -17,7 +17,10 @@ Boards:
  * [Fubarino SD board](Board-Fubarino-SD)
  * [Olimex Duinomite board](Board-Olimex-Duinomite)
  * [chipKIT Max32 board](Board-chipKIT-Max32)
+ * [chipKIT WF32 board](Board-chipKIT-WF32) (draft)
  * [Geoff's Maximite computer and CGCOLORMAX2 board](Board-Geoffs-Maximite)
+ * [Microchip Explorer-16 board](Board-Microchip-Explorer16)
+ * [SparkFun UBW32 board](Board-Sparkfun-UBW32)
 
 Technical docs:
   * [MIPS Instruction Set](MIPS-Instruction-Set)
