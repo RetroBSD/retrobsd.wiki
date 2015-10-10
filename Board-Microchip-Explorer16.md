@@ -236,19 +236,19 @@ is capable to run the RetroBSD operating system.
    90    | PMD 8     | PMP   |      |   --   |                    |
    90    | RG 0      | PORTG | I/O  |   --   |                    |
    91    | RA 6      | PORTA | I/O  |   91   |      LED6          |
-   91    | TRCLK     | TRACE |  O   |   91   |      TRACE         |
+   91    | TRCLK     | Trace |  O   |   91   |      Trace         |
    92    | RA 7      | PORTA | I/O  |   92   |LED7 + 3rd button S5|
-   92    | TRD3      | TRACE |  O   |   92   |      TRACE         |
+   92    | TRD3      | Trace |  O   |   92   |      Trace         |
    93    | PMD 0     | PMP   | I/O  |   93   |                    |
    93    | RE 0      | PORTE | I/O  |   93   |     LCD D0         |
    94    | PMD 1     | PMP   | I/O  |   94   |                    |
    94    | RE 1      | PORTE | I/O  |   94   |     LCD D1         |
    95    | RG14      | PORTG | I/O  |   --   |                    |
-   95    | TRD2      | TRACE |  O   |   --   |      TRACE         |
+   95    | TRD2      | Trace |  O   |   --   |      Trace         |
    96    | RG12      | PORTG | I/O  |   --   |                    |
-   96    | TRD1      | TRACE |  O   |   --   |      TRACE         |
+   96    | TRD1      | Trace |  O   |   --   |      Trace         |
    97    | RG13      | PORTG | I/O  |   97   | Via J10 to 25      |
-   97    | TRD0      | TRACE |  O   |   97   |      TRACE         |
+   97    | TRD0      | Trace |  O   |   97   |      Trace         |
    98    | PMD 2     | PMP   | I/O  |   98   |                    |
    98    | RE 2      | PORTE | I/O  |   98   |     LCD D2         |
    99    | PMD 3     | PMP   | I/O  |   99   |                    |
