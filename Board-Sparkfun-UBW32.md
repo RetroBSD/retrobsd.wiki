@@ -1,11 +1,11 @@
 ![UBW32](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/sparkfun-ubw32.jpg)
 
-[UBW32 board](http://www.sparkfun.com/products/8971)
+[UBW32 board](https://www.sparkfun.com/products/9713)
 ([schematics](http://www.schmalzhaus.com/UBW32/EE/v26/UBW32_MX795_v26_sch.pdf),
 [PCB](http://www.sparkfun.com/datasheets/DevTools/PIC/UBW32_MX460_v262.pdf),
 [Eagle files](http://www.sparkfun.com/datasheets/DevTools/PIC/UBW32_MX460_v262.zip))
-has been designed by [http://www.schmalzhaus.com/UBW32/index.html Brian Schmalz],
-and manufactured by [http://www.sparkfun.com/products/9713 Sparkfun].
+has been designed by [Brian Schmalz](http://www.schmalzhaus.com/UBW32/index.html),
+and manufactured by [Sparkfun](http://www.sparkfun.com/products/9713).
 Latest revision is based on
 [Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en534177)
 microcontroller.
@@ -68,6 +68,7 @@ OK
 ```
 
 Firmware commands:
+
  Example             | Reply             | Description
 ---------------------|-------------------|------------
  C,0,0,0,0,65535,0,0 | OK                | Configure direction of ports A, B, C, D, E, F, G. In bitmasks, 1 is an input, a 0 is an output.
@@ -105,7 +106,7 @@ idProduct          0x003c USB HID Bootloader
 
 PIC32 configuration registers, used by bootloader:
 
- DEVCFG0
+ DEVCFG0            |                               |
 --------------------|-------------------------------|-------------
  CP       = OFF     | Code Protect                  | Generic code protection disabled.
  BWP      = OFF     | Boot Flash Write Protect      | Boot flash protection disabled.
@@ -113,7 +114,7 @@ PIC32 configuration registers, used by bootloader:
  ICESEL   = ICS_PGx2| ICE Channel Select	    | ICE/debugger uses signals PGC2/PGD2.
  DEBUG    = OFF     | Background Debugger Enable    | Background debugger disabled.
 
- DEVCFG1
+ DEVCFG1            |                               |
 --------------------|-------------------------------|-------------
  FWDTEN   = OFF     | Watchdog Timer Enable	    | Watchdog timer disabled.
  WDTPS    = PS1     | Watchdog Timer Postscale      | 1:1
@@ -125,7 +126,7 @@ PIC32 configuration registers, used by bootloader:
  FSOSCEN  = OFF     | Secondary Oscillator Enable   | Secondary oscillator disabled.
  FNOSC    = PRIPLL  | Oscillator Selection	    | Primary oscillator with PLL.
 
- DEVCFG2
+ DEVCFG2            |                               |
 --------------------|-------------------------------|-------------
  FPLLODIV = DIV_1   | PLL Output Divider	    | PLL output divided 1:1.
  UPLLEN   = ON      | USB PLL Enable		    | USB PLL enabled.
