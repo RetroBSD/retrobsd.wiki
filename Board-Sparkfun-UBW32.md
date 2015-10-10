@@ -7,7 +7,7 @@
 has been designed by [Brian Schmalz](http://www.schmalzhaus.com/UBW32/index.html),
 and manufactured by [Sparkfun](http://www.sparkfun.com/products/9713).
 Latest revision is based on
-[Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en534177)
+[Microchip PIC32MX795](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC32MX795F512L)
 microcontroller.
 
 Features:
