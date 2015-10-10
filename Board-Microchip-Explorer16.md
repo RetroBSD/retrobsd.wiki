@@ -4,7 +4,7 @@
 development board with
 [PIC32MX795F512L plug in module](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=MA320003)
 and
-[PICtail board for SD & MMC](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=AC164122)
+[daughter board for SD & MMC](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=AC164122)
 is capable to run the RetroBSD operating system.
 
  CPU pin | Function  | Group | Type | Buffer |PIM pin | Explorer16         | SD PICTail
