@@ -1,6 +1,6 @@
 ![Explorer16](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/microchip-explorer16.jpg)
 
-[Microchip Explorer 16](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en024858)
+[Microchip Explorer 16](http://www.microchip.com/Developmenttools/ProductDetails.aspx?PartNO=DM240001)
 development board with
 [PIC32MX795F512L plug in module](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=MA320003)
 and
