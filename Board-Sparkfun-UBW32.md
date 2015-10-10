@@ -106,33 +106,33 @@ idProduct          0x003c USB HID Bootloader
 
 PIC32 configuration registers, used by bootloader:
 
- DEVCFG0            |                               |
---------------------|-------------------------------|-------------
- CP       = OFF     | Code Protect                  | Generic code protection disabled.
- BWP      = OFF     | Boot Flash Write Protect      | Boot flash protection disabled.
- PWP      = OFF     | Program Flash Write Protect   | Program flash protection disabled.
- ICESEL   = ICS_PGx2| ICE Channel Select	    | ICE/debugger uses signals PGC2/PGD2.
- DEBUG    = OFF     | Background Debugger Enable    | Background debugger disabled.
+ DEVCFG0            | Description
+--------------------|-------------
+ CP       = OFF     | Generic code protection disabled.
+ BWP      = OFF     | Boot flash protection disabled.
+ PWP      = OFF     | Program flash protection disabled.
+ ICESEL   = ICS_PGx2| ICE/debugger uses signals PGC2/PGD2.
+ DEBUG    = OFF     | Background debugger disabled.
 
- DEVCFG1            |                               |
---------------------|-------------------------------|-------------
- FWDTEN   = OFF     | Watchdog Timer Enable	    | Watchdog timer disabled.
- WDTPS    = PS1     | Watchdog Timer Postscale      | 1:1
- FCKSM    = CSECME  | Fail Safe Clock Switching Mode|
- FPBDIV   = DIV_1   | Peripheral Clock divisor      | PBCLK = SYSCLK / 1
- OSCIOFNC = OFF     | CLKO Enable		    | CLKO output disabled.
- POSCMOD  = HS      | Primary Oscillator	    | Primary oscillator in HS mode.
- IESO     = ON      | Internal/External Switch-over | Two-speed startup enabled.
- FSOSCEN  = OFF     | Secondary Oscillator Enable   | Secondary oscillator disabled.
- FNOSC    = PRIPLL  | Oscillator Selection	    | Primary oscillator with PLL.
+ DEVCFG1            | Description
+--------------------|-------------
+ FWDTEN   = OFF     | Watchdog timer disabled.
+ WDTPS    = PS1     | Watchdog timer scale 1:1
+ FCKSM    = CSECME  | Clock switching enabled.
+ FPBDIV   = DIV_1   | PBCLK = SYSCLK / 1
+ OSCIOFNC = OFF     | CLKO output disabled.
+ POSCMOD  = HS      | Primary oscillator in HS mode.
+ IESO     = ON      | Two-speed startup enabled.
+ FSOSCEN  = OFF     | Secondary oscillator disabled.
+ FNOSC    = PRIPLL  | Primary oscillator with PLL.
 
- DEVCFG2            |                               |
---------------------|-------------------------------|-------------
- FPLLODIV = DIV_1   | PLL Output Divider	    | PLL output divided 1:1.
- UPLLEN   = ON      | USB PLL Enable		    | USB PLL enabled.
- UPLLIDIV = DIV_2   | USB PLL Input Divider	    | USB PLL output divided 1:2.
- FPLLMUL  = MUL_20  | PLL Multiplier		    | PLL multiplier 20x.
- FPLLIDIV = DIV_2   | PLL Input Divider	            | PLL input divided 1:2.
+ DEVCFG2            | Description
+--------------------|-------------
+ FPLLODIV = DIV_1   | PLL output divider 1:1.
+ UPLLEN   = ON      | USB PLL enabled.
+ UPLLIDIV = DIV_2   | USB PLL input divider 1:2.
+ FPLLMUL  = MUL_20  | PLL multiplier 20x.
+ FPLLIDIV = DIV_2   | PLL input divider 1:2.
 
 For user programs, a Flash memory region `9d005000-9d07ffff` is allocated.
 Program is started from address `9d006000`.
