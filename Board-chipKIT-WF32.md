@@ -17,7 +17,7 @@ SCK3, U4TX|RD15 (48)|  40  | G    |  --     | GND
           |RE7  (5) |  33  | 7    |RE9  (19)| INT2
           |RE6  (4) |  32  | 6    |RD2  (77)| PWM3
           |RE5  (3) |  31  | 5    |RD1  (76)| PWM2
-          |RE4 (100)|  30  | 4    |RF0  (88)|
+          |RE4 (100)|  30  | 4    |RF1  (88)|
           |RE3  (99)|  29  | 3    |RD0  (72)| SDO1, INT0, PWM1
           |RE2  (98)|  28  | 2    |RE8  (18)| INT1
           |RE1  (94)|  27  | 1    |RF8  (53)| SCL3, SDO3, U1TX
@@ -48,7 +48,7 @@ http://www.smokeandwires.co.nz/blog/a-2-4-tft-touchscreen-shield-for-arduino/
  18/A4 | LCD_RST | RB10  | LCD Reset
  D2    | LCD_D2  | RE8   | LCD Data
  D3    | LCD_D3  | RD0   | LCD Data
- D4    | LCD_D4  | RF0   | LCD Data
+ D4    | LCD_D4  | RF1   | LCD Data
  D5    | LCD_D5  | RD1   | LCD Data
  D6    | LCD_D6  | RD2   | LCD Data / Touch Data XP
  D7    | LCD_D7  | RE9   | LCD Data / Touch Data YM
