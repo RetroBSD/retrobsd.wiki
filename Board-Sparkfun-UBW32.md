@@ -204,7 +204,7 @@ Connector| Signal | Function
 
 # Extensions
 
-To use UART0 port, a
+To use UART1 port, a
 [Sparkfun FTDI Basic Breakout](http://www.sparkfun.com/products/9873)
 adapter can be used.
 How to attach it:
