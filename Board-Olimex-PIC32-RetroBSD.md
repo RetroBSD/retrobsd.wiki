@@ -1,4 +1,4 @@
-![Pinguino-Micro](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/pic32-retrobsd.jpg)
+![Pinguino-Micro](https://raw.githubusercontent.com/wiki/RetroBSD/retrobsd/binaries/pic32-retrobsd.png)
 
 [PIC32-RetroBSD](https://www.olimex.com/Products/Duino/PIC32/PIC32-RETROBSD/open-source-hardware)
 is a tiny open hardware board
