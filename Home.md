@@ -16,6 +16,7 @@ Visit [RetroBSD.org](http://retrobsd.org) for documentation and forum discussion
 Boards:
  * [Fubarino SD board](Board-Fubarino-SD)
  * [Olimex Duinomite board](Board-Olimex-Duinomite)
+ * [Olimex PIC32-RetroBSD board](Board-Olimex-PIC32-RetroBSD)
  * [chipKIT Max32 board](Board-chipKIT-Max32)
  * [chipKIT WF32 board](Board-chipKIT-WF32) (draft)
  * [Geoff's Maximite computer and CGCOLORMAX2 board](Board-Geoffs-Maximite)
