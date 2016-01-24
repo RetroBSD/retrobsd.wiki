@@ -36,7 +36,7 @@ A rich set of peripheral functions is available: UART, SPI, I2C, ADC, timers.
 
 To enter bootloader mode, press the BUT key first, hold it, then press and release the RST key. The LED will now flash and your board is ready to accept new code. The bootloader will appear as a HID device on your computer. Use [pic32prog utility](https://github.com/sergev/pic32prog/wiki) to program the Flash memory.
 
-Early versions of PIC32-RetroBSD board were preprogrammed with outdated version of the bootloader, that did not properly react on BUT key. In this case, you can still enter bootloader mode if you short pin 14 and pin 20 of CON1 and then press and release the RST key.
+Early versions of PIC32-RetroBSD board were preprogrammed with outdated version of the bootloader, that did not properly react on BUT key. In this case, you can still enter bootloader mode if you short pin 14 (RD8) and pin 20 (GND) of CON1 and then press and release the RST key.
 
 # Signals
 
