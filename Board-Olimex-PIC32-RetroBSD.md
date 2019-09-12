@@ -109,7 +109,7 @@ UEXT | PIC32      | Function
 
 # LEDs and button
 
-         | PIC32      | Function
+ Signal  | PIC32      | Function
 ---------|------------|--------
   LED1   |  RG6  (4)  | Green, UEXT/9, SD card
   LED2   |  RD1  (49) | Yellow, CON2/6
